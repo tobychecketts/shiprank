@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "tools": [
     {
       "name": "Cursor",
@@ -425,7 +425,7 @@
       "pricingUrl": "https://www.descript.com/pricing",
       "pricingNote": "",
       "rankReason": "Text-based video editing makes polished demos quick",
-      "lastChecked": "2026-11-16"
+      "lastChecked": "2026-11-29"
     },
     {
       "name": "Loom",
@@ -445,7 +445,7 @@
       "pricingUrl": "https://www.loom.com/pricing",
       "pricingNote": "",
       "rankReason": "Fastest for quick walkthroughs, fewer editing tools",
-      "lastChecked": "2026-11-15"
+      "lastChecked": "2026-11-29"
     },
     {
       "name": "LangGraph",
@@ -510,6 +510,27 @@
   ],
   "releases": [
     {
+      "date": "2026-11-28",
+      "name": "Orca 1.4.281: run Claude Code, Codex and other CLI agents side by side, now with steadier chats and a better phone app",
+      "summary": "Orca, Stably AI's free open-source desktop app for running many CLI coding agents in parallel (each in its own git worktree), shipped 1.4.281. Claude and ACP chats now keep working through an Orca restart on macOS and Linux, Droid and Kimi sessions can be resumed in chat, /mcp lists a new chat's MCP servers before you send anything, and the phone companion gets a session sidebar, one-tap pairing, workspace search and diff-line comments.",
+      "url": "https://github.com/stablyai/orca/releases/tag/v1.4.281",
+      "verified": "2026-11-29"
+    },
+    {
+      "date": "2026-11-28",
+      "name": "Qwen Code 0.29.0: workspace memory across worktrees and auto-fetched models for custom providers",
+      "summary": "Alibaba's open-source Qwen Code terminal agent reached 0.29.0. Setting up or reconnecting a custom provider in /auth now fetches the model list from OpenAI- and Anthropic-compatible endpoints, workspace memory persists across task worktrees (with a /memory migrate-worktree command), the Web Shell shows and controls scheduled tasks inline, and /verify-pr gains a preflight that requires choosing host or VM before untrusted PR code runs. No known breaking changes.",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "verified": "2026-11-29"
+    },
+    {
+      "date": "2026-11-27",
+      "name": "Replit: Agent Browser, Overview inbox and Gemini 4 Carbon; Core support moves to AI troubleshooting",
+      "summary": "Replit Agent can now use Agent Browser to navigate and interact with websites during a task, for example exploring an existing product or extracting web data. A new Overview page gathers chats and projects by what needs your input, what's in progress and what's ready for review. Gemini 4 Carbon joins the model selector, and Enterprise teams can build apps from Microsoft 365 Copilot. Core plan technical support now uses AI troubleshooting; direct access to a support engineer is on Pro and Enterprise.",
+      "url": "https://docs.replit.com/updates",
+      "verified": "2026-11-29"
+    },
+    {
       "date": "2026-11-27",
       "name": "GitHub Copilot CLI 1.0.117: custom CA certificates for sandboxed commands and opt-in tools for custom agents",
       "summary": "Copilot CLI 1.0.117 adds a sandbox setting to trust custom CA certificates for sandboxed commands behind TLS-intercepting proxies, and lets custom agents opt in to tools explicitly. Approving an MCP server's tools no longer also approves Copilot's built-in requests when names clash, and autopilot now asks before launching each extension.",
@@ -536,6 +557,13 @@
       "summary": "Espressif introduced ESP ZeroCode AI, a browser-based studio for Espressif boards. It writes a product spec from a plain-language description, draws wiring on your board's real pins, builds and reviews a complete ESP-IDF project, tests it in an emulator, then guides checks on real hardware, with nothing to install.",
       "url": "https://developer.espressif.com/blog/2026/11/introducing-esp-zerocode-ai/",
       "verified": "2026-11-28"
+    },
+    {
+      "date": "2026-11-26",
+      "name": "OpenCode 2.4.2: GPT-6.2 system prompt, Esc to take back a message, and site-only web fetch approvals",
+      "summary": "OpenCode 2.4.2 gives GPT-6.2 Sol and Astra a system prompt written for them, and pressing Esc before the model has written anything puts your message back in the composer to edit. 'Always allow' for a web fetch now allows only that site instead of every URL, automations keep running after a failed run, and image and video generation moved into Code Mode, saving about 700 tokens per request.",
+      "url": "https://opencode.ai/changelog",
+      "verified": "2026-11-29"
     },
     {
       "date": "2026-11-26",
@@ -1243,35 +1271,7 @@
       "summary": "From 30 October, new Bolt database tables are private by default, so your app needs explicit permissions to read or write data. Existing databases aren't affected, and Bolt sets up permissions when it creates a new database; if you hit a permissions error you can ask Bolt to fix the table permissions.",
       "url": "https://support.bolt.new/release-notes",
       "verified": "2026-10-31"
-    },
-    {
-      "date": "2026-10-29",
-      "name": "OpenAI Codex CLI 0.166",
-      "summary": "Codex CLI 0.166.0 adds keyboard-driven transcript selection with search, codex queue --resume for unloaded threads, codex doctor --network-only diagnostics, clearer safety-block explanations, and GPT-6.1 Terra in the bundled, Vertex AI and Amazon Bedrock catalogs.",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.166.0",
-      "verified": "2026-11-01"
-    },
-    {
-      "date": "2026-10-29",
-      "name": "Mistral Large 4 open weights",
-      "summary": "Mistral released the weights of its improved Mistral Large 4 (Le Chonk), a ~1T-parameter multimodal MoE model with a 1M-token context, which Mistral calls the best open-weight model for coding. Download from Hugging Face or use it via the Mistral API and OpenRouter at $0.70/$2.10 per 1M input/output tokens; commercial model-as-a-service use needs a separate licence.",
-      "url": "https://huggingface.co/blog/mistral-large4",
-      "verified": "2026-10-30"
-    },
-    {
-      "date": "2026-10-29",
-      "name": "Lovable: import apps from Replit, Bolt, Base44, v0 or Manus, or an existing website",
-      "summary": "You can now bring a project built elsewhere into Lovable and keep building: upload a ZIP export from Replit, Bolt, Base44, v0 or Manus, or enter the address of an existing site, including Wix, Squarespace or Webflow sites. The first import is free; later imports use standard build credits.",
-      "url": "https://docs.lovable.dev/changelog",
-      "verified": "2026-11-03"
-    },
-    {
-      "date": "2026-10-29",
-      "name": "Factory Droid 1.0",
-      "summary": "Factory released Droid 1.0, a rebuilt harness for its model-agnostic coding agent. Programmatic tool calling is now on by default: the model writes a sandboxed JavaScript program that can run hundreds of tool calls in one request, keeping raw outputs out of context. Factory reports higher Terminal-Bench 4 scores at lower cost than other harnesses (self-reported).",
-      "url": "https://factory.com/news/frontier-harness",
-      "verified": "2026-10-31"
     }
   ],
-  "lastVerified": "2026-11-28"
+  "lastVerified": "2026-11-29"
 }
