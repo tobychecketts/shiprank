@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "tools": [
     {
       "name": "Cursor",
@@ -284,7 +284,7 @@
       "pricingUrl": "https://openrouter.ai/pricing",
       "pricingNote": "No markup on inference; Business plan fee is 8%. BYOK includes $25,000/month of list-price inference with no fee, 5% after.",
       "rankReason": "Best for switching models, but adds a middle layer",
-      "lastChecked": "2026-11-17"
+      "lastChecked": "2026-11-30"
     },
     {
       "name": "Figma Make",
@@ -465,7 +465,7 @@
       "pricingUrl": "https://www.langchain.com/pricing",
       "pricingNote": "Plus pay-as-you-go usage",
       "rankReason": "Most control for production stateful agents",
-      "lastChecked": "2026-11-16"
+      "lastChecked": "2026-11-30"
     },
     {
       "name": "CrewAI",
@@ -510,6 +510,34 @@
   ],
   "releases": [
     {
+      "date": "2026-11-30",
+      "name": "Orca 1.4.283: lighter desktop app, roomier pull request review and bot chats that keep their tools",
+      "summary": "Orca, Stably AI's free open-source desktop app for running Claude Code, Codex and other CLI coding agents side by side, shipped 1.4.283. It does less background work and uses less memory for terminal scrollback and inactive worktrees, gives the pull request page more room for the diff, keeps bot chats' tools across a restart or update, improves terminal typing in the phone app, and lets you search your AI provider accounts.",
+      "url": "https://github.com/stablyai/orca/releases/tag/v1.4.283",
+      "verified": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "OpenAI: Agent Builder and /v1/prompts reach their shutdown date; Evals go read-only",
+      "summary": "OpenAI's deprecations page lists 30 November 2026 as the date when Agent Builder and the /v1/prompts endpoint (reusable prompt objects) are deprecated and the Evals dashboard, API and graders become read-only. OpenAI's suggested replacements are the Agents SDK or ChatGPT Workspace Agents for Agent Builder, keeping prompt text in your own code, and Promptfoo for evals. ChatKit stays available.",
+      "url": "https://platform.openai.com/docs/deprecations",
+      "verified": "2026-11-30"
+    },
+    {
+      "date": "2026-11-29",
+      "name": "OpenCode 2.4.3: Automations view in Desktop, 11 new themes and a new default code font",
+      "summary": "OpenCode, the open-source coding agent, released 2.4.3. The Desktop app gains an Automations view where you can see scheduled and event-driven automations across your servers, which session each one wakes, and pause, resume or delete them. It also adds 11 themes, recalibrates the existing themes for WCAG 2.2 contrast, makes OpenMono the default code and terminal font, and adds an optional Find in session in the terminal app.",
+      "url": "https://opencode.ai/changelog",
+      "verified": "2026-11-30"
+    },
+    {
+      "date": "2026-11-29",
+      "name": "Qwen Code 0.29.1: one-click /autofix-pr controls and a setting for where worktrees go",
+      "summary": "Alibaba's open-source Qwen Code agent shipped 0.29.1. /autofix-pr gets one-click start, resume and clean-up controls in the Web Shell plus multi-round audits and a new --audit flag, a new worktree.root setting (default .qwen/worktrees) controls where session worktrees are created, and the Web Shell works better on phones and tablets, including the slash and Skill menu on touch devices.",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+      "verified": "2026-11-30"
+    },
+    {
       "date": "2026-11-28",
       "name": "Orca 1.4.281: run Claude Code, Codex and other CLI agents side by side, now with steadier chats and a better phone app",
       "summary": "Orca, Stably AI's free open-source desktop app for running many CLI coding agents in parallel (each in its own git worktree), shipped 1.4.281. Claude and ACP chats now keep working through an Orca restart on macOS and Linux, Droid and Kimi sessions can be resumed in chat, /mcp lists a new chat's MCP servers before you send anything, and the phone companion gets a session sidebar, one-tap pairing, workspace search and diff-line comments.",
@@ -522,6 +550,20 @@
       "summary": "Alibaba's open-source Qwen Code terminal agent reached 0.29.0. Setting up or reconnecting a custom provider in /auth now fetches the model list from OpenAI- and Anthropic-compatible endpoints, workspace memory persists across task worktrees (with a /memory migrate-worktree command), the Web Shell shows and controls scheduled tasks inline, and /verify-pr gains a preflight that requires choosing host or VM before untrusted PR code runs. No known breaking changes.",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
       "verified": "2026-11-29"
+    },
+    {
+      "date": "2026-11-27",
+      "name": "Google Antigravity App 2.36: Auto mode approves safe edits outside your project, plus a floating composer",
+      "summary": "Google's Antigravity App v2.36.0 expands Auto mode so it approves safe file edits in other version-controlled repositories, and new files outside your current project, without asking. It also adds a floating composer with live agent status in maximized side panels, carries what you said on a voice call into the local conversation, finds custom skills in ~/.agents/skills, and includes 26 fixes, such as localhost addresses in the built-in browser now loading over HTTP.",
+      "url": "https://antigravity.google/docs/changelog/",
+      "verified": "2026-11-30"
+    },
+    {
+      "date": "2026-11-27",
+      "name": "MCP reference servers v2.6.0: eight security fixes for the git, memory and fetch servers",
+      "summary": "The official Model Context Protocol reference servers released v2.6.0, fixing eight vulnerabilities in three servers. The fixes include mcp-server-git running programs named in a repository's Git LFS settings and leaking credentials through crafted remotes. If your coding agent uses them, update mcp-server-git and mcp-server-fetch to 2026.11.27 and @modelcontextprotocol/server-memory to 2.2.2, and on Windows update @modelcontextprotocol/server-filesystem to 2.4.1.",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0",
+      "verified": "2026-11-30"
     },
     {
       "date": "2026-11-27",
@@ -1236,42 +1278,7 @@
       "summary": "Claude Code added CLAUDE_CODE_SUBAGENT_EFFORT to set the effort level subagents run at, a CLAUDE_CODE_DISABLE_ULTRATHINK switch, and pooled group budgets in the Claude apps gateway. Fast mode for Opus 4.8 is deprecated and will be removed on 30 Nov 2026 (requests will error, not fall back); Anthropic says to move to Opus 5.5.",
       "url": "https://code.claude.com/docs/en/changelog",
       "verified": "2026-11-01"
-    },
-    {
-      "date": "2026-10-30",
-      "name": "Replit Cloud Agents for company codebases (Enterprise) + Agent chat messaging",
-      "summary": "Replit Enterprise customers can describe a change in plain language and a Cloud Agent finds the relevant code, makes the change, tests it in the running app and opens a GitHub pull request or GitLab merge request with screenshots and video, working in isolated cloud sandboxes for engineers to review. On Pro and Enterprise, Agent can now send messages to other chats or start new ones, and GPT-6.1 Terra is in the model selector for Agent in Power Mode.",
-      "url": "https://docs.replit.com/updates",
-      "verified": "2026-11-03"
-    },
-    {
-      "date": "2026-10-30",
-      "name": "OpenCode 2.2.3: use your Claude Code login inside OpenCode",
-      "summary": "The open-source OpenCode agent added a built-in Claude Agent provider: install Claude Code, run claude auth login, then pick Claude Agent in /connect to use your Claude Code login and models while OpenCode keeps its own tools and permissions. Desktop also got faster on long, streaming sessions.",
-      "url": "https://opencode.ai/changelog",
-      "verified": "2026-11-01"
-    },
-    {
-      "date": "2026-10-30",
-      "name": "Lovable project and personal memory",
-      "summary": "Lovable now remembers preferences, decisions and facts you state while building and applies them in later conversations. Project memory is shared by everyone who can edit a project; personal memory covers how you like to work across all projects. Memory settings show a plain-language summary you can correct or switch off.",
-      "url": "https://docs.lovable.dev/changelog",
-      "verified": "2026-11-03"
-    },
-    {
-      "date": "2026-10-30",
-      "name": "Claude Code: block writes outside working directories + idle compaction",
-      "summary": "Claude Code added a permissions.blockWritesOutsideWorkingDirectories setting so Write, Edit and NotebookEdit refuse paths outside your working directories in every permission mode, plus idle compaction in VS Code and Claude Desktop's Code tab that summarises long (200K+ token) idle conversations before your next message.",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "verified": "2026-10-31"
-    },
-    {
-      "date": "2026-10-30",
-      "name": "Bolt database tables private by default",
-      "summary": "From 30 October, new Bolt database tables are private by default, so your app needs explicit permissions to read or write data. Existing databases aren't affected, and Bolt sets up permissions when it creates a new database; if you hit a permissions error you can ask Bolt to fix the table permissions.",
-      "url": "https://support.bolt.new/release-notes",
-      "verified": "2026-10-31"
     }
   ],
-  "lastVerified": "2026-11-29"
+  "lastVerified": "2026-11-30"
 }
