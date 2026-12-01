@@ -2,10 +2,10 @@
   "updated": "2026-12-01",
   "tools": [
     {
-      "name": "Cursor",
+      "name": "Grok Build",
       "category": "AI code editors",
       "rank": 1,
-      "url": "https://cursor.com",
+      "url": "https://grok.com/product/build",
       "bestFor": "Day-to-day AI-assisted coding in a VS Code-style editor",
       "pricing": "Free tier: Yes · Entry: $8/month (Plus, Grok models only); Premium $30/month",
       "pros": [
@@ -17,10 +17,11 @@
       ],
       "freeTier": "Yes",
       "entryPrice": "$8/month (Plus, Grok models only); Premium $30/month",
-      "pricingUrl": "https://cursor.com/pricing",
+      "pricingUrl": "https://grok.com/pricing",
       "pricingNote": "Plans bundled with X/Grok subscription; Plus is Grok-only; Premium+ add cloud agents & third-party models at API list price",
       "rankReason": "Best all-round agentic editor; deepest agent + cloud agent features",
-      "lastChecked": "2026-11-24"
+      "lastChecked": "2026-12-01",
+      "formerly": "Formerly Cursor (renamed 30 Nov 2026)"
     },
     {
       "name": "GitHub Copilot",

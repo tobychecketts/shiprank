@@ -72,6 +72,8 @@ def is_free(t): return str(t.get("freeTier", "")).lower().startswith("yes")
 def row(t, n, note=None, big=False):
     name = f'<a class="name" href="{BASE}tools/{slug(t["name"])}/">{e(t["name"])}</a>' if internal(t["name"]) else f'<a class="name" href="{t["url"]}" rel="nofollow">{e(t["name"])}</a>'
     why = note if note is not None else t.get("rankReason", "")
+    if note is None and t.get("formerly"):
+        why = (t["formerly"] + (". " + why if why else "")).strip()
     links = (f'<a href="{BASE}tools/{slug(t["name"])}/">Our notes</a> · ' if internal(t["name"]) else "") + f'<a href="{t["pricingUrl"]}" rel="nofollow">Pricing</a> checked {nice(t["lastChecked"])}'
     pc = (f'<p class="pc"><b>Good:</b> {e("; ".join(t["pros"]))}. <b>Less good:</b> {e("; ".join(t["cons"]))}.</p>' if big and t.get("pros") else "")
     return (f'<li class="row"><span class="n">{n}</span><div>{name}' + 
@@ -94,7 +96,7 @@ bycat = {c: sorted([x for x in d["tools"] if x["category"] == c], key=lambda x: 
 # (Hermes v0.23.0 is not v0; Lovable importing from Replit is not a Replit
 # release; Microsoft Copilot is not GitHub Copilot).
 _ALIAS = {
-    "Cursor": ["Cursor"],
+    "Grok Build": ["Grok Build", "Cursor"],
     "GitHub Copilot": ["GitHub Copilot"],
     "Windsurf": ["Windsurf"],
     "Lovable": ["Lovable"],
@@ -121,7 +123,7 @@ _ALIAS = {
     "OpenAI Agents SDK": ["OpenAI Agents SDK", "OpenAI Agents API"],
 }
 _HOST_TOOL = {
-    "cursor.com": "Cursor", "lovable.dev": "Lovable", "docs.lovable.dev": "Lovable",
+    "cursor.com": "Grok Build", "lovable.dev": "Lovable", "docs.lovable.dev": "Lovable",
     "v0.app": "v0", "replit.com": "Replit", "docs.replit.com": "Replit",
     "devin.ai": "Devin", "bolt.new": "Bolt.new", "support.bolt.new": "Bolt.new",
     "builder.io": "Builder.io", "vercel.com": "Vercel", "windsurf.com": "Windsurf",
@@ -216,14 +218,17 @@ for t in d["tools"]:
     else:
         rel_html = (f'<div class="sechead"><h2>Recent releases</h2><a href="{BASE}weekly/">This week →</a></div>'
                     f'<p class="mute">No new releases in the last 30 days. See the <a href="{BASE}weekly/">weekly roundup</a> for what has shipped across all tools.</p>')
-    body = f"""<div class="head">{kicker(("Rankings", f"{BASE}#rankings"), (c, f"{BASE}best/{slug(c)}/"), (t["name"], None))}<h1>{e(t['name'])}</h1><p class="dek">{e(t['bestFor'])}.</p><p class="mute" style="margin-top:12px">No. {t['rank']} of {len(bycat[c])} in <a href="{BASE}best/{slug(c)}/">{e(lc(c))}</a>. Prices checked {nice(t['lastChecked'])}.</p></div>
+    formerly = t.get("formerly")
+    formerly_html = (e(formerly) + ". ") if formerly else ""
+    meta = (f"{t['name']}" + (" (formerly Cursor)" if formerly else "") + f": {t['bestFor']}. Free tier: {t['freeTier']}. Entry price: {t['entryPrice']}. Ranked #{t['rank']} in {c}.")
+    body = f"""<div class="head">{kicker(("Rankings", f"{BASE}#rankings"), (c, f"{BASE}best/{slug(c)}/"), (t["name"], None))}<h1>{e(t['name'])}</h1><p class="dek">{e(t['bestFor'])}.</p><p class="mute" style="margin-top:12px">{formerly_html}No. {t['rank']} of {len(bycat[c])} in <a href="{BASE}best/{slug(c)}/">{e(lc(c))}</a>. Prices checked {nice(t['lastChecked'])}.</p></div>
 <div class="cols"><div class="article"><h2>Why it's No. {t['rank']}</h2><p>{e(t['rankReason'])}.</p>
 <div class="twocol"><div><h3>What's good</h3><ul>{''.join('<li>'+e(x)+'</li>' for x in t['pros'])}</ul></div><div><h3>What's not</h3><ul>{''.join('<li>'+e(x)+'</li>' for x in t['cons'])}</ul></div></div>
 {('<h2>Head-to-heads</h2><ul>'+cmps+'</ul>') if cmps else ''}
 {rel_html}
 <div class="sechead"><h3>Other {e(noun(c))} we rank</h3><a href="{BASE}best/{slug(c)}/">Full ranking →</a></div><ol class="board">{''.join(row(x, x['rank']) for x in peers)}</ol></div>
 <aside class="side"><section><h2>Price</h2>{facts}<p style="margin-top:16px">{try_btn(t, cls="btn solid")}</p>{'<p><small>We may earn a commission if you sign up through this link. It doesn&#39;t affect the ranking.</small></p>' if t.get("affiliate") else ''}</section></aside></div>"""
-    page(f"tools/{s}", f"{t['name']} Review & Pricing ({YEAR}) – ShipRank", f"{t['name']}: {t['bestFor']}. Free tier: {t['freeTier']}. Entry price: {t['entryPrice']}. Ranked #{t['rank']} in {c}."[:160], body, active="rankings")
+    page(f"tools/{s}", f"{t['name']} Review & Pricing ({YEAR}) – ShipRank", meta[:160], body, active="rankings")
 
 # ---- best-of category pages ----
 for c in cats:
@@ -334,7 +339,7 @@ dated = sorted([r for r in d["releases"] if re.match(r"\d{4}-\d{2}-\d{2}$", r["d
 beginner = next((g for g in G if g["slug"] == "best-ai-coding-tool-for-beginners"), G[0])
 intro = (f'<section class="intro"><h1>We rank AI coding tools by what they’re <em>actually</em> good for.</h1>'
          f'<p>Pick the job you need doing, like writing code, building an app without code, or putting it online, and we’ll tell you which tool we’d use and roughly what it costs. We check prices on the official pages and add new releases every morning. Nobody can pay to move up.</p>'
-         f'<p>New to all this? Start with <a href="{BASE}guides/{beginner["slug"]}/">the best AI coding tool for beginners</a>. Can’t code at all? Read <a href="{BASE}guides/best-ai-coding-tool-for-non-developers/">the best AI tools for non-developers</a>, or see <a href="{BASE}compare/lovable-vs-bolt/">Lovable vs Bolt.new</a> and <a href="{BASE}compare/cursor-vs-github-copilot/">Cursor vs GitHub Copilot</a>.</p></section>')
+         f'<p>New to all this? Start with <a href="{BASE}guides/{beginner["slug"]}/">the best AI coding tool for beginners</a>. Can’t code at all? Read <a href="{BASE}guides/best-ai-coding-tool-for-non-developers/">the best AI tools for non-developers</a>, or see <a href="{BASE}compare/lovable-vs-bolt/">Lovable vs Bolt.new</a> and <a href="{BASE}compare/grok-build-vs-github-copilot/">Grok Build vs GitHub Copilot</a>.</p></section>')
 boards = "".join(f'<div class="sechead" id="{slug(c)}"><h2>{e(c)}</h2><a href="{BASE}best/{slug(c)}/">Full ranking →</a></div><ol class="board">{"".join(row(t, t["rank"]) for t in bycat[c])}</ol>' for c in cats)
 jump = '<p class="jump">Jump to: ' + " · ".join(f'<a href="#{slug(c)}">{e(c)}</a>' for c in cats) + '</p>'
 side = (f'<aside class="side"><section><h2>Shipped lately</h2><ul class="log">' + "".join(f'<li><span class="date">{nice(r["date"])}</span><b>{e(r["name"])}</b><p>{e(r["summary"])}</p></li>' for r in dated[:8]) + f'</ul><p><a href="{BASE}weekly/">Everything from this week →</a></p></section>'
@@ -362,7 +367,15 @@ open("robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.
 print(f"Built {len(urls)} URLs")
 
 # ---- short-link redirects (fix links that got cut off when shared; not in sitemap) ----
-REDIRECTS = {"compare/cu": "compare/cursor-vs-github-copilot/", "tools/repl": "tools/replit/", "tools": "tools/v0/"}
+REDIRECTS = {
+    "compare/cu": "compare/grok-build-vs-github-copilot/",
+    "tools/repl": "tools/replit/",
+    "tools": "tools/v0/",
+    "tools/cursor": "tools/grok-build/",
+    "compare/cursor-vs-github-copilot": "compare/grok-build-vs-github-copilot/",
+    "compare/cursor-vs-windsurf-vs-github-copilot": "compare/grok-build-vs-windsurf-vs-github-copilot/",
+    "guides/cursor-vs-claude-code": "guides/grok-build-vs-claude-code/",
+}
 for src, dst in REDIRECTS.items():
     os.makedirs(src, exist_ok=True)
     u = BASE + dst
@@ -372,9 +385,12 @@ for src, dst in REDIRECTS.items():
 # ---- 404 page: if a shared link got cut off, jump to the page it was meant to be ----
 import json as _json
 _paths = sorted({"/" + u[len(BASE):] for u in urls if u.startswith(BASE)})
+_alias = {"/" + src.rstrip("/"): "/" + dst.lstrip("/") for src, dst in REDIRECTS.items()}
 with open("404.html", "w") as f:
     f.write('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found – ShipRank</title><meta name="robots" content="noindex"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/assets/style.css">'
-            '<script>(function(){var P=' + _json.dumps(_paths) + ';var p=location.pathname.toLowerCase().replace(/\\/+$/,"");if(p.length<3)return;'
+            '<script>(function(){var P=' + _json.dumps(_paths) + ';var R=' + _json.dumps(_alias) + ';var p=location.pathname.toLowerCase().replace(/\\/+$/,"");if(p.length<3)return;'
+            'if(R[p]){location.replace(R[p]+location.search);return;}'
+            'var rk=Object.keys(R).filter(function(k){return k.indexOf(p)===0&&k!==p;});rk.sort(function(a,b){return a.length-b.length;});if(rk.length){location.replace(R[rk[0]]+location.search);return;}'
             'var m=P.filter(function(x){return x.indexOf(p)===0&&x!==p+"/";});'
             'if(!m.length){var q=p.replace(/[^/]+$/,"");m=[q+"/"].filter(function(x){return P.indexOf(x)>-1&&x.length>1;});}'
             'm.sort(function(a,b){return a.length-b.length;});if(m.length)location.replace(m[0]+location.search);})();</script>'

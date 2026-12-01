@@ -7,7 +7,7 @@
    "intro": "Every tool below lists a free tier on its official pricing page (checked 16 Oct 2026). Free tiers are usage-limited; limits are noted where we verified them.",
    "tools": [
     "GitHub Copilot",
-    "Cursor",
+    "Grok Build",
     "Windsurf",
     "OpenAI Codex",
     "Devin",
@@ -56,7 +56,7 @@
    "intro": "A lean stack for one person shipping a SaaS. One pick per job, all with a free tier or low entry price (checked 16 Oct 2026).",
    "tools": [
     "Lovable",
-    "Cursor",
+    "Grok Build",
     "Claude Code",
     "Supabase",
     "Vercel",
@@ -64,7 +64,7 @@
    ],
    "notes": {
     "Lovable": "Build the first version from a prompt.",
-    "Cursor": "Take over the code when you outgrow the builder.",
+    "Grok Build": "Formerly Cursor. Take over the code when you outgrow the builder.",
     "Claude Code": "Delegate bigger refactors in the terminal.",
     "Supabase": "Database, auth and storage.",
     "Vercel": "Hosting with preview deploys.",
@@ -73,7 +73,7 @@
    "faq": [
     [
      "What's the minimum monthly cost?",
-     "You can start on free tiers for Lovable, Cursor, Supabase, Vercel and Loom. Claude Code needs Claude Pro ($20/month). Costs rise with usage."
+     "You can start on free tiers for Lovable, Grok Build (formerly Cursor), Supabase, Vercel and Loom. Claude Code needs Claude Pro ($20/month). Costs rise with usage."
     ]
    ]
   },
@@ -110,10 +110,10 @@
     "Claude Code",
     "OpenAI Codex",
     "Devin",
-    "Cursor"
+    "Grok Build"
    ],
    "notes": {
-    "Cursor": "Not a standalone agent, but its Premium plan includes cloud agents and automations."
+    "Grok Build": "Formerly Cursor. Not a standalone agent, but its Premium plan includes cloud agents and automations."
    },
    "faq": [
     [
@@ -128,26 +128,26 @@
    "updated": "2026-10-27",
    "title": "Best AI coding tool for beginners (2026)",
    "metaTitle": "Best AI Coding Tool for Beginners (2026): Honest Picks – ShipRank",
-   "desc": "The best AI coding tools for beginners in 2026: GitHub Copilot, Replit, Cursor, Devin Desktop and Claude Code compared on free plans, price and learning curve.",
+   "desc": "The best AI coding tools for beginners in 2026: GitHub Copilot, Replit, Grok Build (formerly Cursor), Devin Desktop and Claude Code compared on free plans, price and learning curve.",
    "intro": "If you want to learn to code, or at least understand the code AI writes for you, you need a different tool from a no-code app builder. These are the AI coding tools we'd hand a beginner in October 2026, ranked by how gentle the learning curve is and how far the free plan gets you.",
    "top": [
     {
      "h": "Quick answer",
-     "html": "<div class=card><p><b>Start with <a href=\"@/tools/github-copilot/\">GitHub Copilot</a>'s free plan inside VS Code</b> if you're following a course or tutorial. If you don't want to install anything, use <a href=\"@/tools/replit/\">Replit</a> in your browser. Once you're building real projects and want a stronger agent, move up to <a href=\"@/tools/cursor/\">Cursor</a>. Save <a href=\"@/tools/claude-code/\">Claude Code</a> for when you're comfortable in a terminal.</p><p>Don't want to write code at all? You'll be happier with a prompt-to-app builder. See our <a href=\"@/guides/best-ai-app-builders-for-beginners/\">best AI app builders for beginners</a> guide instead.</p></div>"
+     "html": "<div class=card><p><b>Start with <a href=\"@/tools/github-copilot/\">GitHub Copilot</a>'s free plan inside VS Code</b> if you're following a course or tutorial. If you don't want to install anything, use <a href=\"@/tools/replit/\">Replit</a> in your browser. Once you're building real projects and want a stronger agent, move up to <a href=\"@/tools/grok-build/\">Grok Build</a>. Save <a href=\"@/tools/claude-code/\">Claude Code</a> for when you're comfortable in a terminal.</p><p>Don't want to write code at all? You'll be happier with a prompt-to-app builder. See our <a href=\"@/guides/best-ai-app-builders-for-beginners/\">best AI app builders for beginners</a> guide instead.</p></div>"
     }
    ],
    "picksTitle": "Our picks for beginners",
    "tools": [
     "GitHub Copilot",
     "Replit",
-    "Cursor",
+    "Grok Build",
     "Windsurf",
     "Claude Code"
    ],
    "notes": {
     "GitHub Copilot": "The free plan includes 2,000 code completions a month plus limited chat and agent use, and it runs inside VS Code, the editor most tutorials use. Pro is $10/month.",
     "Replit": "There's nothing to install: you write, run and host code in the browser, and Free Mode lets you start without paying. The Core plan is $20/month ($18 billed annually).",
-    "Cursor": "The most popular AI editor and our #1 overall. The free plan has limited agent and chat requests. Plus ($8/month) only includes Grok models, and Premium ($30/month) adds cloud agents and other providers' models at API list price.",
+    "Grok Build": "Formerly Cursor. The most popular AI editor and our #1 overall. The free plan has limited agent and chat requests. Plus ($8/month) only includes Grok models, and Premium ($30/month) adds cloud agents and other providers' models at API list price.",
     "Windsurf": "Windsurf is now called Devin Desktop, and its plans carried over unchanged. It's built around running several agents at once, which is more than most beginners need.",
     "Claude Code": "Claude Code isn't included on Claude's Free plan. It needs Pro ($20/month, or $17/month billed annually) or above. It's a superb agent, but it's terminal-first, which is a hurdle on day one."
    },
@@ -158,11 +158,11 @@
     },
     {
      "h": "What beginners should look for",
-     "html": "<ul><li><b>Inline suggestions and a chat panel.</b> Seeing a suggestion as you type, then asking \"explain this line\", is the fastest way to learn. Copilot and Cursor both do this inside the editor.</li><li><b>An agent that asks before acting.</b> Agents can edit many files and run commands. Claude Code, for example, asks permission before changing files or running commands. Keep those prompts switched on while you're learning.</li><li><b>Usage you can see.</b> Copilot shows usage and alerts at 75%, 90% and 100% of any budget you set. Cursor's allowance refreshes weekly, so one heavy day doesn't wipe out your month.</li><li><b>Somewhere to run your code.</b> Replit runs and hosts in the browser. With an editor like Cursor or Copilot you run code on your own computer and deploy with a host such as <a href=\"@/tools/vercel/\">Vercel</a> or <a href=\"@/tools/netlify/\">Netlify</a>.</li></ul>"
+     "html": "<ul><li><b>Inline suggestions and a chat panel.</b> Seeing a suggestion as you type, then asking \"explain this line\", is the fastest way to learn. Copilot and Grok Build both do this inside the editor.</li><li><b>An agent that asks before acting.</b> Agents can edit many files and run commands. Claude Code, for example, asks permission before changing files or running commands. Keep those prompts switched on while you're learning.</li><li><b>Usage you can see.</b> Copilot shows usage and alerts at 75%, 90% and 100% of any budget you set. Grok Build's allowance refreshes weekly, so one heavy day doesn't wipe out your month.</li><li><b>Somewhere to run your code.</b> Replit runs and hosts in the browser. With an editor like Grok Build or Copilot you run code on your own computer and deploy with a host such as <a href=\"@/tools/vercel/\">Vercel</a> or <a href=\"@/tools/netlify/\">Netlify</a>.</li></ul>"
     },
     {
      "h": "A simple path from beginner to shipping",
-     "html": "<ol><li><b>Week 1–2:</b> install VS Code and turn on GitHub Copilot Free. Follow any beginner course and use chat to explain every suggestion you accept.</li><li><b>Week 3–4:</b> build one small project end to end, such as a to-do list or a personal site. If setup is fighting you, build it on Replit instead.</li><li><b>Month 2:</b> try <a href=\"@/tools/cursor/\">Cursor</a>'s free plan and use the agent for multi-file changes. Read every change before you accept it.</li><li><b>When you're comfortable in a terminal:</b> try a coding agent like Claude Code on a real repo. Our <a href=\"@/guides/cursor-vs-claude-code/\">Cursor vs Claude Code</a> guide explains when each fits.</li></ol><p>Want to compare the editors side by side? See <a href=\"@/compare/cursor-vs-windsurf-vs-github-copilot/\">Cursor vs Windsurf vs GitHub Copilot</a> and our <a href=\"@/best/ai-code-editors/\">best AI code editors</a> ranking.</p>"
+     "html": "<ol><li><b>Week 1–2:</b> install VS Code and turn on GitHub Copilot Free. Follow any beginner course and use chat to explain every suggestion you accept.</li><li><b>Week 3–4:</b> build one small project end to end, such as a to-do list or a personal site. If setup is fighting you, build it on Replit instead.</li><li><b>Month 2:</b> try <a href=\"@/tools/grok-build/\">Grok Build</a>'s free plan and use the agent for multi-file changes. Read every change before you accept it.</li><li><b>When you're comfortable in a terminal:</b> try a coding agent like Claude Code on a real repo. Our <a href=\"@/guides/grok-build-vs-claude-code/\">Grok Build vs Claude Code</a> guide explains when each fits.</li></ol><p>Want to compare the editors side by side? See <a href=\"@/compare/grok-build-vs-windsurf-vs-github-copilot/\">Grok Build vs Windsurf vs GitHub Copilot</a> and our <a href=\"@/best/ai-code-editors/\">best AI code editors</a> ranking.</p>"
     },
     {
      "h": "Mistakes to avoid",
@@ -179,8 +179,8 @@
      "Yes. Copilot Free includes 2,000 code completions a month and limited chat and agent usage. Copilot Pro is $10/month (checked 27 Oct 2026)."
     ],
     [
-     "Is Cursor free?",
-     "Yes, Cursor has a free plan with limited agent and chat requests. Paid plans start at $8/month (Plus, Grok models only), and Premium is $30/month (checked 27 Oct 2026)."
+     "Is Grok Build free?",
+     "Yes, Grok Build (formerly Cursor) has a free plan with limited agent and chat requests. Paid plans start at $8/month (Plus, Grok models only), and Premium is $30/month (checked 27 Oct 2026)."
     ],
     [
      "Is Claude Code free?",
@@ -201,8 +201,8 @@
      "https://github.com/features/copilot/plans"
     ],
     [
-     "Cursor pricing",
-     "https://cursor.com/pricing"
+     "Grok Build pricing",
+     "https://grok.com/pricing"
     ],
     [
      "Claude pricing (Claude Code plans)",
@@ -321,80 +321,80 @@
    ]
   },
   {
-   "slug": "cursor-vs-claude-code",
+   "slug": "grok-build-vs-claude-code",
    "published": "2026-10-27",
    "updated": "2026-10-27",
-   "title": "Cursor vs Claude Code (2026): which should you use?",
-   "metaTitle": "Cursor vs Claude Code (2026): Which Should You Use? – ShipRank",
-   "desc": "Cursor vs Claude Code for vibe coders: AI editor vs terminal-first agent, models, free plans and pricing compared from official pages, with an honest verdict.",
-   "intro": "Cursor and Claude Code are two of the most popular ways to build with AI, but they're different kinds of tool. Cursor is an AI code editor with agents built in. Claude Code is Anthropic's coding agent, which you steer from the terminal, your editor, the web or Slack. Here's how to choose, with pricing checked on 27 October 2026.",
+   "title": "Grok Build vs Claude Code (2026): which should you use?",
+   "metaTitle": "Grok Build vs Claude Code (2026): Which Should You Use? – ShipRank",
+   "desc": "Grok Build (formerly Cursor) vs Claude Code for vibe coders: AI editor vs terminal-first agent, models, free plans and pricing compared from official pages, with an honest verdict.",
+   "intro": "Grok Build (formerly Cursor) and Claude Code are two of the most popular ways to build with AI, but they're different kinds of tool. Grok Build is an AI code editor with agents built in. Claude Code is Anthropic's coding agent, which you steer from the terminal, your editor, the web or Slack. Here's how to choose, with pricing checked on 27 October 2026.",
    "top": [
     {
      "h": "Quick verdict",
-     "html": "<div class=card><p><b>Pick <a href=\"@/tools/cursor/\">Cursor</a></b> if you want to see and edit code in a visual editor, switch between models from different providers, and start on a free plan. <b>Pick <a href=\"@/tools/claude-code/\">Claude Code</a></b> if you're comfortable in a terminal and want to hand off bigger, longer-running tasks like refactors, migrations or \"fix this issue and open a pull request\". Many builders use both: Claude Code has a native extension that runs inside Cursor.</p></div>"
+     "html": "<div class=card><p><b>Pick <a href=\"@/tools/grok-build/\">Grok Build</a></b> if you want to see and edit code in a visual editor, switch between models from different providers, and start on a free plan. <b>Pick <a href=\"@/tools/claude-code/\">Claude Code</a></b> if you're comfortable in a terminal and want to hand off bigger, longer-running tasks like refactors, migrations or \"fix this issue and open a pull request\". Many builders use both: Claude Code has a native extension that runs inside Grok Build.</p></div>"
     }
    ],
    "picksTitle": "At a glance",
    "tools": [
-    "Cursor",
+    "Grok Build",
     "Claude Code"
    ],
    "notes": {
-    "Cursor": "A VS Code-style editor with agents, plus a CLI, Slack integration and AI pull request reviews on GitHub. Free plan available. Plus is $8/month (Grok models only), Premium is $30/month.",
-    "Claude Code": "Runs in the terminal, with extensions for VS Code, Cursor, Devin Desktop and JetBrains, plus web, desktop, mobile and Slack. Not on Claude's Free plan; Pro is $20/month ($17/month billed annually)."
+    "Grok Build": "Formerly Cursor. A VS Code-style editor with agents, plus a CLI, Slack integration and AI pull request reviews on GitHub. Free plan available. Plus is $8/month (Grok models only), Premium is $30/month.",
+    "Claude Code": "Runs in the terminal, with extensions for VS Code, Grok Build (formerly Cursor), Devin Desktop and JetBrains, plus web, desktop, mobile and Slack. Not on Claude's Free plan; Pro is $20/month ($17/month billed annually)."
    },
    "sections": [
     {
      "h": "The core difference: editor vs agent",
-     "html": "<p><b>Cursor</b> is where you write code. You get tab completions, inline edits and a chat panel. Its agent can plan and make multi-file changes, and on higher plans you can launch cloud agents that work in parallel. You stay close to the code and review diffs as they happen.</p><p><b>Claude Code</b> is a coding agent you direct. Anthropic describes it as handling everything from bug fixes and tests to multi-hour refactors. It explores the codebase on its own, runs your tests and can open pull requests through GitHub and GitLab. Used in the terminal, it runs locally and asks permission before changing files or running commands.</p><p>In practice, Cursor feels like pair programming and Claude Code feels like delegating to a colleague.</p>"
+     "html": "<p><b>Grok Build</b> is where you write code. You get tab completions, inline edits and a chat panel. Its agent can plan and make multi-file changes, and on higher plans you can launch cloud agents that work in parallel. You stay close to the code and review diffs as they happen.</p><p><b>Claude Code</b> is a coding agent you direct. Anthropic describes it as handling everything from bug fixes and tests to multi-hour refactors. It explores the codebase on its own, runs your tests and can open pull requests through GitHub and GitLab. Used in the terminal, it runs locally and asks permission before changing files or running commands.</p><p>In practice, Grok Build feels like pair programming and Claude Code feels like delegating to a colleague.</p>"
     },
     {
      "h": "Pricing compared",
-     "html": "<div style=\"overflow-x:auto\"><table><tr><th></th><th>Cursor</th><th>Claude Code</th></tr><tr><th>Free</th><td>Yes, with limited agent and chat requests</td><td>No. Claude's Free plan doesn't include Claude Code</td></tr><tr><th>Entry plan</th><td>Plus $8/month (Grok models only)</td><td>Claude Pro $20/month ($17/month billed annually)</td></tr><tr><th>Main paid plan</th><td>Premium $30/month: 4x Plus usage, cloud agents, AI code reviews, third-party models at API list price</td><td>Max from $100/month: 5x or 20x Pro usage</td></tr><tr><th>Top plans</th><td>Super $100/month, Ultra $200/month</td><td>Max 20x</td></tr><tr><th>Limits</th><td>Usage allowance refreshes weekly, with top-offs available</td><td>Rolling 5-hour limits plus weekly limits on paid plans; usage credits at API rates</td></tr><tr><th>Pay as you go</th><td>Third-party models billed at API list price</td><td>Claude Console account billed at API rates</td></tr></table></div><p><small>Prices in USD, excluding tax, from <a href=\"https://cursor.com/pricing\" rel=\"nofollow\">cursor.com/pricing</a> and <a href=\"https://claude.com/pricing\" rel=\"nofollow\">claude.com/pricing</a>, checked 27 Oct 2026.</small></p><p>One thing to know about Cursor in 2026: its plans are now bundled with an X/Grok subscription. Plus only includes Grok models. Premium and above include Grok usage, and other providers' models (OpenAI, Anthropic, Google) are billed separately at API list price.</p>"
+     "html": "<div style=\"overflow-x:auto\"><table><tr><th></th><th>Grok Build</th><th>Claude Code</th></tr><tr><th>Free</th><td>Yes, with limited agent and chat requests</td><td>No. Claude's Free plan doesn't include Claude Code</td></tr><tr><th>Entry plan</th><td>Plus $8/month (Grok models only)</td><td>Claude Pro $20/month ($17/month billed annually)</td></tr><tr><th>Main paid plan</th><td>Premium $30/month: 4x Plus usage, cloud agents, AI code reviews, third-party models at API list price</td><td>Max from $100/month: 5x or 20x Pro usage</td></tr><tr><th>Top plans</th><td>Super $100/month, Ultra $200/month</td><td>Max 20x</td></tr><tr><th>Limits</th><td>Usage allowance refreshes weekly, with top-offs available</td><td>Rolling 5-hour limits plus weekly limits on paid plans; usage credits at API rates</td></tr><tr><th>Pay as you go</th><td>Third-party models billed at API list price</td><td>Claude Console account billed at API rates</td></tr></table></div><p><small>Prices in USD, excluding tax, from <a href=\"https://grok.com/pricing\" rel=\"nofollow\">grok.com/pricing</a> and <a href=\"https://claude.com/pricing\" rel=\"nofollow\">claude.com/pricing</a>, checked 27 Oct 2026.</small></p><p>One thing to know about Grok Build in 2026: its plans are now bundled with an X/Grok subscription. Plus only includes Grok models. Premium and above include Grok usage, and other providers' models (OpenAI, Anthropic, Google) are billed separately at API list price.</p>"
     },
     {
      "h": "Models",
-     "html": "<p>Cursor is model-agnostic. Its model picker includes options from OpenAI, Anthropic, Google, xAI and Cursor's own models, so you can pick a cheap fast model for small edits and a frontier model for hard problems. Claude Code uses Anthropic's Claude models. On the Pro plan, Claude's pricing page lists Opus, Sonnet and Haiku.</p>"
+     "html": "<p>Grok Build is model-agnostic. Its model picker includes options from OpenAI, Anthropic, Google, xAI and Grok Build's own models, so you can pick a cheap fast model for small edits and a frontier model for hard problems. Claude Code uses Anthropic's Claude models. On the Pro plan, Claude's pricing page lists Opus, Sonnet and Haiku.</p>"
     },
     {
      "h": "Which should you choose?",
-     "html": "<p><b>Choose Cursor if you:</b></p><ul><li>Are newer to coding and want to see every change in a visual editor</li><li>Want a free plan to start</li><li>Like switching between models from different providers</li><li>Want completions while you type, not just an agent</li></ul><p><b>Choose Claude Code if you:</b></p><ul><li>Are comfortable with the terminal and git</li><li>Want to delegate larger tasks and review the results</li><li>Already pay for Claude Pro or Max for chat, since Claude Code is included</li><li>Work across big, unfamiliar codebases</li></ul><p>Still deciding? Compare more options in <a href=\"@/compare/cursor-vs-windsurf-vs-github-copilot/\">Cursor vs Windsurf vs GitHub Copilot</a>, <a href=\"@/compare/claude-code-vs-openai-codex-vs-devin/\">Claude Code vs OpenAI Codex vs Devin</a>, and our rankings of the <a href=\"@/best/ai-code-editors/\">best AI code editors</a> and <a href=\"@/best/coding-agents/\">best coding agents</a>.</p>"
+     "html": "<p><b>Choose Grok Build if you:</b></p><ul><li>Are newer to coding and want to see every change in a visual editor</li><li>Want a free plan to start</li><li>Like switching between models from different providers</li><li>Want completions while you type, not just an agent</li></ul><p><b>Choose Claude Code if you:</b></p><ul><li>Are comfortable with the terminal and git</li><li>Want to delegate larger tasks and review the results</li><li>Already pay for Claude Pro or Max for chat, since Claude Code is included</li><li>Work across big, unfamiliar codebases</li></ul><p>Still deciding? Compare more options in <a href=\"@/compare/grok-build-vs-windsurf-vs-github-copilot/\">Grok Build vs Windsurf vs GitHub Copilot</a>, <a href=\"@/compare/claude-code-vs-openai-codex-vs-devin/\">Claude Code vs OpenAI Codex vs Devin</a>, and our rankings of the <a href=\"@/best/ai-code-editors/\">best AI code editors</a> and <a href=\"@/best/coding-agents/\">best coding agents</a>.</p>"
     },
     {
      "h": "Can you use both together?",
-     "html": "<p>Yes, and it's a common setup. Anthropic lists native Claude Code extensions for VS Code, Cursor and Devin Desktop. You can edit and review in Cursor while Claude Code handles a bigger task in the terminal. The trade-off is cost: you'd be paying for two subscriptions, so start with one and add the other only if you hit its limits.</p>"
+     "html": "<p>Yes, and it's a common setup. Anthropic lists native Claude Code extensions for VS Code, Grok Build and Devin Desktop. You can edit and review in Grok Build while Claude Code handles a bigger task in the terminal. The trade-off is cost: you'd be paying for two subscriptions, so start with one and add the other only if you hit its limits.</p>"
     }
    ],
    "faq": [
     [
-     "Is Cursor better than Claude Code?",
-     "Neither is better at everything. Cursor is better if you want a visual editor, a free plan and a choice of models. Claude Code is better for delegating large, multi-step tasks from the terminal. ShipRank ranks Cursor #1 among AI code editors and Claude Code #1 among coding agents."
+     "Is Grok Build better than Claude Code?",
+     "Neither is better at everything. Grok Build is better if you want a visual editor, a free plan and a choice of models. Claude Code is better for delegating large, multi-step tasks from the terminal. ShipRank ranks Grok Build #1 among AI code editors and Claude Code #1 among coding agents."
     ],
     [
      "Is Claude Code free?",
      "No. Claude Code isn't included on Claude's Free plan. It comes with Pro ($20/month, or $17/month billed annually), Max (from $100/month), Team and Enterprise plans, or pay-as-you-go API usage through a Claude Console account."
     ],
     [
-     "How much does Cursor cost in 2026?",
-     "Cursor has a free plan. Paid plans are Plus at $8/month (Grok models only), Premium at $30/month, Super at $100/month and Ultra at $200/month. Third-party models are billed separately at API list price (checked 27 Oct 2026)."
+     "How much does Grok Build cost in 2026?",
+     "Grok Build has a free plan. Paid plans are Plus at $8/month (Grok models only), Premium at $30/month, Super at $100/month and Ultra at $200/month. Third-party models are billed separately at API list price (checked 27 Oct 2026)."
     ],
     [
-     "Can I use Claude models in Cursor?",
-     "Yes. Cursor's model picker includes Anthropic models, but on Premium and above they're billed separately at API list price rather than drawing from your plan's included usage. The Plus plan only includes Grok models."
+     "Can I use Claude models in Grok Build?",
+     "Yes. Grok Build's model picker includes Anthropic models, but on Premium and above they're billed separately at API list price rather than drawing from your plan's included usage. The Plus plan only includes Grok models."
     ],
     [
-     "Can I run Claude Code inside Cursor?",
-     "Yes. Anthropic offers a native Claude Code extension that works in VS Code, Cursor and Devin Desktop, and you can also run it in Cursor's built-in terminal."
+     "Can I run Claude Code inside Grok Build?",
+     "Yes. Anthropic offers a native Claude Code extension that works in VS Code, Grok Build and Devin Desktop, and you can also run it in Grok Build's built-in terminal."
     ]
    ],
    "sources": [
     [
-     "Cursor pricing",
-     "https://cursor.com/pricing"
+     "Grok Build pricing",
+     "https://grok.com/pricing"
     ],
     [
-     "Cursor features",
-     "https://cursor.com/features"
+     "Grok Build product page",
+     "https://grok.com/product/build"
     ],
     [
      "Claude pricing",
@@ -557,8 +557,8 @@
      "Yes, to a point. Lovable, Bolt.new, Replit, v0 and Figma Make all have free plans with daily or monthly limits. Bolt.new's free sites show Bolt branding, and Replit's one free published app goes down after 30 days."
     ],
     [
-     "Do I need Cursor or Claude Code?",
-     "Not to start. Those are tools for people who work with code directly. If you get curious later, see our guide to the best AI coding tools for beginners."
+     "Do I need Grok Build or Claude Code?",
+     "Not to start. Grok Build (formerly Cursor) and Claude Code are tools for people who work with code directly. If you get curious later, see our guide to the best AI coding tools for beginners."
     ],
     [
      "Which is cheapest once I pay?",

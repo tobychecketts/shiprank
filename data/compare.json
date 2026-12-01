@@ -22,17 +22,17 @@
  },
  "articles": [
   {
-   "slug": "cursor-vs-windsurf-vs-github-copilot",
-   "title": "Cursor vs Windsurf vs GitHub Copilot (2026): which AI code editor should vibe coders use?",
-   "desc": "Cursor vs Windsurf vs GitHub Copilot compared for vibe coders: verdict, pricing checked 16 Oct 2026, who each suits, and FAQs.",
+   "slug": "grok-build-vs-windsurf-vs-github-copilot",
+   "title": "Grok Build vs Windsurf vs GitHub Copilot (2026): which AI code editor should vibe coders use?",
+   "desc": "Grok Build (formerly Cursor) vs Windsurf vs GitHub Copilot compared for vibe coders: verdict, pricing checked 16 Oct 2026, who each suits, and FAQs.",
    "tools": [
-    "Cursor",
+    "Grok Build",
     "Windsurf",
     "GitHub Copilot"
    ],
-   "verdict": "Pick <b>Cursor</b> if you want the deepest agent features and don't mind its new Grok/X-bundled plans. Pick <b>GitHub Copilot</b> if you want the cheapest solid paid tier ($10/month Pro) inside the IDE you already use. Pick <b>Windsurf</b> if you want a capable agentic editor at $20/month and like trying an alternative.",
+   "verdict": "Pick <b>Grok Build</b> if you want the deepest agent features and don't mind its new Grok/X-bundled plans. Pick <b>GitHub Copilot</b> if you want the cheapest solid paid tier ($10/month Pro) inside the IDE you already use. Pick <b>Windsurf</b> if you want a capable agentic editor at $20/month and like trying an alternative.",
    "who": {
-    "Cursor": "Builders who live in one editor all day and want agent mode, cloud agents and automations (Premium plan and up).",
+    "Grok Build": "Builders who live in one editor all day and want agent mode, cloud agents and automations (Premium plan and up).",
     "Windsurf": "Builders who want an AI-native editor with a free tier and a straightforward $20/month Pro plan.",
     "GitHub Copilot": "Anyone already on GitHub or using JetBrains/VS Code/other IDEs who wants AI without switching editor."
    },
@@ -42,12 +42,12 @@
      "Yes. All three list a free plan on their official pricing pages (checked 16 Oct 2026), with limited usage."
     ],
     [
-     "Why is Cursor's pricing linked to X/Grok?",
-     "Cursor's pricing page (16 Oct 2026) shows plans sold via X Subscription Corp with Grok features included. The Plus plan ($8/month) is Grok-models-only; third-party models are billed at API list price."
+     "Why is Grok Build's pricing linked to X/Grok?",
+     "Grok Build's pricing page (16 Oct 2026) shows plans sold via X Subscription Corp with Grok features included. The Plus plan ($8/month) is Grok-models-only; third-party models are billed at API list price."
     ],
     [
      "Which is cheapest for paid use?",
-     "Of the entry paid plans we checked: Cursor Plus $8/month (Grok models only), Copilot Pro $10/month, Windsurf Pro $20/month."
+     "Of the entry paid plans we checked: Grok Build Plus $8/month (Grok models only), Copilot Pro $10/month, Windsurf Pro $20/month."
     ]
    ]
   },
@@ -264,18 +264,18 @@
    ]
   },
   {
-   "slug": "cursor-vs-github-copilot",
+   "slug": "grok-build-vs-github-copilot",
    "updated": "2026-11-10",
-   "title": "Cursor vs GitHub Copilot (2026): which AI coding assistant is worth paying for?",
-   "desc": "Cursor vs GitHub Copilot: free plans, Copilot Pro at $10 vs Cursor Plus at $8 and Premium at $30, which editors they work in, and our pick. Checked 10 Nov 2026.",
+   "title": "Grok Build vs GitHub Copilot (2026): which AI coding assistant is worth paying for?",
+   "desc": "Grok Build (formerly Cursor) vs GitHub Copilot: free plans, Copilot Pro at $10 vs Grok Build Plus at $8 and Premium at $30, which editors they work in, and our pick. Checked 10 Nov 2026.",
    "tools": [
-    "Cursor",
+    "Grok Build",
     "GitHub Copilot"
    ],
-   "verdict": "Pick <b>GitHub Copilot</b> if you want to stay in the editor you already use: it works in VS Code, Visual Studio, JetBrains, Xcode, Neovim, Eclipse and Zed, and Pro is $10/month with unlimited completions. Pick <b>Cursor</b> if you want an AI-first editor and the strongest agent features. Cloud agents and other companies' models start on Premium at $30/month.",
-   "body": "<h2>The main differences</h2><ul><li><b>Where it runs.</b> Cursor is its own editor. Copilot plugs into the editor you already use, the terminal (Copilot CLI) and GitHub itself.</li><li><b>The cheap plans.</b> Cursor Plus is $8/month, but it only includes Grok models. Copilot Pro is $10/month with unlimited inline suggestions and $15 a month of AI credits for chat and agents.</li><li><b>The serious plans.</b> Cursor Premium ($30/month) adds cloud agents and automations, AI code reviews, and other companies' models billed at API list price. Copilot Pro+ ($39/month) adds premium models and more included usage.</li><li><b>How you buy it.</b> Cursor plans are sold through X Subscription Corp and bundle X and Grok features. Copilot is billed by GitHub.</li></ul><p>Want the three-way version with Windsurf? See <a href=\"@/compare/cursor-vs-windsurf-vs-github-copilot/\">Cursor vs Windsurf vs GitHub Copilot</a> and the <a href=\"@/best/ai-code-editors/\">AI code editor ranking</a>.</p>",
+   "verdict": "Pick <b>GitHub Copilot</b> if you want to stay in the editor you already use: it works in VS Code, Visual Studio, JetBrains, Xcode, Neovim, Eclipse and Zed, and Pro is $10/month with unlimited completions. Pick <b>Grok Build</b> if you want an AI-first editor and the strongest agent features. Cloud agents and other companies' models start on Premium at $30/month.",
+   "body": "<h2>The main differences</h2><ul><li><b>Where it runs.</b> Grok Build is its own editor. Copilot plugs into the editor you already use, the terminal (Copilot CLI) and GitHub itself.</li><li><b>The cheap plans.</b> Grok Build Plus is $8/month, but it only includes Grok models. Copilot Pro is $10/month with unlimited inline suggestions and $15 a month of AI credits for chat and agents.</li><li><b>The serious plans.</b> Grok Build Premium ($30/month) adds cloud agents and automations, AI code reviews, and other companies' models billed at API list price. Copilot Pro+ ($39/month) adds premium models and more included usage.</li><li><b>How you buy it.</b> Grok Build plans are sold through X Subscription Corp and bundle X and Grok features. Copilot is billed by GitHub.</li></ul><p>Want the three-way version with Windsurf? See <a href=\"@/compare/grok-build-vs-windsurf-vs-github-copilot/\">Grok Build vs Windsurf vs GitHub Copilot</a> and the <a href=\"@/best/ai-code-editors/\">AI code editor ranking</a>.</p>",
    "who": {
-    "Cursor": "People who code most days and want one AI-native editor with agents, cloud agents and automations.",
+    "Grok Build": "People who code most days and want one AI-native editor with agents, cloud agents and automations.",
     "GitHub Copilot": "Anyone happy in VS Code, JetBrains, Xcode and the rest who wants dependable AI help at the lowest solid price."
    },
    "faq": [
@@ -284,16 +284,16 @@
      "Yes. Copilot Free includes 2,000 inline suggestions a month and limited chat and agent use, with no credit card (checked 10 Nov 2026)."
     ],
     [
-     "Is Cursor free?",
-     "Yes. Cursor's free plan includes limited agent and chat requests."
+     "Is Grok Build free?",
+     "Yes. Grok Build's free plan includes limited agent and chat requests."
     ],
     [
      "Which is cheaper?",
-     "Cursor Plus is $8/month but only includes Grok models. Copilot Pro is $10/month. Cursor Premium, which adds cloud agents and other companies' models at API list price, is $30/month."
+     "Grok Build Plus is $8/month but only includes Grok models. Copilot Pro is $10/month. Grok Build Premium, which adds cloud agents and other companies' models at API list price, is $30/month."
     ],
     [
      "Can I use Claude or GPT models?",
-     "On Copilot Pro, the pricing page lists models from Anthropic, OpenAI, Google and xAI, with some reserved for Pro+. On Cursor, other companies' models need Premium or higher and are billed at API list price."
+     "On Copilot Pro, the pricing page lists models from Anthropic, OpenAI, Google and xAI, with some reserved for Pro+. On Grok Build, other companies' models need Premium or higher and are billed at API list price."
     ]
    ]
   },
