@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "tools": [
     {
       "name": "Cursor",
@@ -251,7 +251,7 @@
       "rank": 3,
       "url": "https://ai.google.dev",
       "bestFor": "Long-context and multimodal apps",
-      "pricing": "Free tier: Yes for some models (not all) · Entry: Example paid model: $2/$10 per 1M in/out, rising to $4/$20 from 1 Dec 2026",
+      "pricing": "Free tier: Yes for some models (not all) · Entry: Example paid model (Gemini 4 Carbon): $4/$20 per 1M in/out (doubled from $2/$10 on 1 Dec 2026)",
       "pros": [
         "Generous free tier",
         "Long context"
@@ -260,11 +260,11 @@
         "Docs spread across products"
       ],
       "freeTier": "Yes for some models (not all)",
-      "entryPrice": "Example paid model: $2/$10 per 1M in/out, rising to $4/$20 from 1 Dec 2026",
+      "entryPrice": "Example paid model (Gemini 4 Carbon): $4/$20 per 1M in/out (doubled from $2/$10 on 1 Dec 2026)",
       "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-      "pricingNote": "Price rise announced for 1 Dec 2026",
+      "pricingNote": "Gemini 4 Carbon and Gemini 4 Argon standard prices doubled on 1 Dec 2026; Batch and Flex are half the standard price",
       "rankReason": "Generous free tier and long context",
-      "lastChecked": "2026-11-18"
+      "lastChecked": "2026-12-01"
     },
     {
       "name": "OpenRouter",
@@ -485,7 +485,7 @@
       "pricingUrl": "https://www.crewai.com/pricing",
       "pricingNote": "No self-serve paid tier listed",
       "rankReason": "Quickest way to multi-agent crews",
-      "lastChecked": "2026-11-18"
+      "lastChecked": "2026-12-01"
     },
     {
       "name": "OpenAI Agents SDK",
@@ -509,6 +509,69 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-11-30",
+      "name": "Cursor is now Grok Build: rewritten Agents Window (open beta) and a Grok Build TUI with Cursor's agent harness",
+      "summary": "SpaceXSI and Cursor have merged their coding products under the Grok Build name: Cursor becomes the Grok Build desktop app and the Grok Build TUI becomes its terminal companion. The rewritten Agents Window, in open beta, is said to be 3x more responsive and is no longer built on VS Code internals. The TUI gains third-party models, workflows, memory, agent-to-agent messaging and /import-claude, /resume-claude and /resume-codex. From 7 December, tag @Build instead of @Cursor in Slack, GitHub, Linear and Jira.",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "verified": "2026-12-01"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "Codex Cloud: Codex can use a browser and desktop, with private preview links and SSH",
+      "summary": "OpenAI says Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. You can watch the cloud desktop and take over, open your app through a private HTTPS preview link that only you can access, or connect from your own terminal or editor over SSH. It works in the Default environment without a repository or in an environment with a GitHub or GitLab repo. OpenAI's docs say Browser Use and Computer Use aren't available in every cloud task.",
+      "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+      "verified": "2026-12-01"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "Claude projects (beta) for Team and Enterprise: one coordinator chat that runs work in parallel threads",
+      "summary": "Anthropic brought its redesigned projects to Team and Enterprise plans in beta. Each new project has a coordinator chat that splits your requests into threads that run in parallel; threads inherit the project's instructions, and cloud threads also use project memory and keep working after you close your laptop. Existing projects become classic projects. On eligible Team plans projects turn on by default from 9 December unless an Owner keeps them off; on Enterprise an Owner must turn them on.",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "verified": "2026-12-01"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "Claude Code 2.1.333: REVIEW.md for /code-review and stopping one agent in a workflow",
+      "summary": "Claude Code 2.1.333 makes local /code-review runs follow a REVIEW.md in the root of your repository's default branch, lets Claude stop one running agent in a workflow while the others continue, adds a Built-in tab to /plugin, and returns an error code (spend_limit_reached) when a gateway user hits their spend limit. It also adds a long list of new APIs and events for mods.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "verified": "2026-12-01"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "StepFun Step 5 for agentic coding, now on Vercel AI Gateway",
+      "summary": "StepFun's flagship Step 5 model is available on Vercel AI Gateway as stepfun/step-5. Vercel says it is built for agentic work such as writing, debugging and testing code, uses fewer tokens than Step 5 Preview, and adds video input alongside text and images, with a 1M-token context window. StepFun's own pricing page lists step-5 at $1.00 per 1M input tokens ($0.10 cached) and $2.70 per 1M output tokens.",
+      "url": "https://vercel.com/changelog/step-5-now-available-on-ai-gateway",
+      "verified": "2026-12-01"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "Vercel Sandbox: stream a sandbox desktop to your browser with screen-relay",
+      "summary": "Vercel Labs released screen-relay, an open-source tool that streams the desktop of a Vercel Sandbox to your browser. You can control the desktop yourself or watch an agent drive it with the screen-relay CLI, passing control back and forth (only one can control input at a time). It needs Sandbox CLI 4.12.0 or later, and anyone with the viewer link can control the desktop, so keep it private.",
+      "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser",
+      "verified": "2026-12-01"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "Kiro: memories sync across devices, Shared Kiro Crew, and Enterprise Management GA",
+      "summary": "Amazon's Kiro can now sync the memories it learns across Kiro IDE, Kiro CLI and Kiro Web, import memories from assistants such as Claude Code or Codex, and export them to a file. Kiro Crew 0.14.0 adds Shared Kiro Crew, one Crew a whole team works in with its own identity and a record of who did what, and Kiro Enterprise Management, one policy in the AWS console for rules, settings and cost controls, is now generally available.",
+      "url": "https://kiro.dev/changelog/",
+      "verified": "2026-12-01"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "GitHub Copilot for JetBrains: scheduled automations (preview) and Foundry models in Copilot agent",
+      "summary": "GitHub Copilot for JetBrains IDEs can now create automated tasks that run on a regular schedule (preview). Copilot agent can use Microsoft Foundry and Azure OpenAI models with a choice of thinking effort, sessions from the GitHub Copilot app open straight in IntelliJ IDEA, and the built-in JetBrains MCP server integration is generally available in 2026.1 and later. JetBrains IDEs 2025.2 are no longer supported.",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+      "verified": "2026-12-01"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "Bolt: Forge research preview ends; Pro plans lose Forge",
+      "summary": "Bolt's Forge research preview ended on 30 November at 9:00 AM PT. Forge is no longer included on Pro, where the agent picker now shows Standard and Max and Forge projects open with the Standard agent; unused Forge usage is not converted to tokens. Existing Lite subscribers keep Forge at $9 a month, but Lite is closed to new subscribers.",
+      "url": "https://support.bolt.new/release-notes",
+      "verified": "2026-12-01"
+    },
     {
       "date": "2026-11-30",
       "name": "Orca 1.4.283: lighter desktop app, roomier pull request review and bot chats that keep their tools",
@@ -1264,21 +1327,7 @@
       "summary": "Lovable now lets you download a software bill of materials for your project from the dependency list in the Security view, in SPDX 2.3 or CycloneDX 1.5 format. It lists production dependencies and their known vulnerabilities, so you can hand it to a security or procurement team. Downloading is free.",
       "url": "https://docs.lovable.dev/changelog",
       "verified": "2026-11-04"
-    },
-    {
-      "date": "2026-10-31",
-      "name": "DeepSeek dsh-superagent (open-source research prototype)",
-      "summary": "DeepSeek's Harness team open-sourced dsh-superagent under the MIT licence: a proactive coding agent for one GitHub repository that listens to GitHub (and optionally Feishu), turns authorised requests into work items, runs each in its own agent session and directory, and replies with results such as pull requests. A web panel shows what needs a person. DeepSeek labels it research code, not production-ready, and it runs as a bundle for DeepSeek Harness.",
-      "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
-      "verified": "2026-11-02"
-    },
-    {
-      "date": "2026-10-31",
-      "name": "Claude Code 2.1.316: subagent effort control; Opus 4.8 fast mode deprecated",
-      "summary": "Claude Code added CLAUDE_CODE_SUBAGENT_EFFORT to set the effort level subagents run at, a CLAUDE_CODE_DISABLE_ULTRATHINK switch, and pooled group budgets in the Claude apps gateway. Fast mode for Opus 4.8 is deprecated and will be removed on 30 Nov 2026 (requests will error, not fall back); Anthropic says to move to Opus 5.5.",
-      "url": "https://code.claude.com/docs/en/changelog",
-      "verified": "2026-11-01"
     }
   ],
-  "lastVerified": "2026-11-30"
+  "lastVerified": "2026-12-01"
 }
