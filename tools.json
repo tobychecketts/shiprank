@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "tools": [
     {
       "name": "Grok Build",
@@ -103,7 +103,7 @@
       "pricingUrl": "https://bolt.new/pricing",
       "pricingNote": "Pro starts at 10M tokens/month, no daily limit, custom domains, no Bolt branding; Teams $30/member/month",
       "rankReason": "Great in-browser full-stack prototyping, slightly less polished output",
-      "lastChecked": "2026-11-21"
+      "lastChecked": "2026-12-03"
     },
     {
       "name": "v0",
@@ -124,7 +124,7 @@
       "pricingUrl": "https://v0.app/pricing",
       "pricingNote": "Plus includes $30 of monthly credits plus $2 of free daily credits on login; Business $100/user/month",
       "rankReason": "Best UI quality but tied to React/Next.js",
-      "lastChecked": "2026-11-21"
+      "lastChecked": "2026-12-03"
     },
     {
       "name": "Replit",
@@ -510,6 +510,104 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-03",
+      "name": "Claude Code 2.1.335: add remote MCP servers as claude.ai connectors, click-to-view files and /desktop on Linux",
+      "summary": "Claude Code 2.1.335 adds claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal on paid plans, and Tab completion for /model, /effort, /mcp and other command arguments. In fullscreen, clicking a file path in a reply opens the file beside the chat at the right line. Linux desktops get /desktop and claude --desktop, and a new /claude-api harness-audit finds agent code written for older models and proposes fixes as a diff.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "OpenCode 2.4.4: plugins can answer model requests, pop-out Settings and jump to sessions by ID",
+      "summary": "OpenCode 2.4.4 lets plugins using the session.http.request hook answer model HTTP requests directly, which makes custom gateways, mocks and request interception easier. Settings can pop out into its own window, themes get a searchable swatch picker, and you can paste a session ID into the Command Palette or open opencode://session/<id> links to jump straight to a session.",
+      "url": "https://opencode.ai/changelog",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "Qwen Code 0.29.3: clearer streaming status and approvals for agent runs in Web Shell",
+      "summary": "Alibaba's open-source Qwen Code agent shipped 0.29.3. The Web Shell status line gains an estimate tooltip, a clickable stop button and clearer Esc hints, and the composer now lists managed Host agent runs, flags the ones waiting for approval and jumps to them. Exec tool source is shown as highlighted JavaScript, and Intel desktop builds running under Rosetta on Apple Silicon now point you to the Apple Silicon download.",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "OpenAI models stay in Grok Build (formerly Cursor) after new OpenAI and SpaceX deal",
+      "summary": "OpenAI says it has reached a new agreement with SpaceX that keeps OpenAI models available in Grok Build, formerly Cursor, and will expand access to its Astra models to more developers and businesses. OpenAI had planned to wind down Cursor's access after SpaceX bought it; the new agreement adds stronger protections around how the models and their outputs can be used.",
+      "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Qoder Forge: hand a whole feature to an agent that plans, builds, tests and shows its evidence",
+      "summary": "Qoder introduced Forge, which takes a goal, agrees scope and done criteria up front, then splits the work into analysis, implementation and verification subtasks that run in parallel or in sequence, with a model you choose for each. It runs smoke checks and deeper tests, auto-fixes clear must-fix issues and finishes with a summary of what was built and verified, leaving merges, releases and destructive steps to you.",
+      "url": "https://forum.qoder.com/t/introducing-qoder-forge-from-agentic-coding-to-agentic-delivery/14471",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Qoder QBot: an AI team that keeps cloud and local tasks moving while you're away",
+      "summary": "QBot is a new AI team inside Qoder. You give it a goal and the context it needs, and it breaks the work down, hands jobs between bots, and asks you when it needs input or approval. Cloud tasks keep running with your computer off, and work that needs your local setup can be passed to an authorised device that is online. Qoder subscribers can claim 1,000 QBot credits for a limited time.",
+      "url": "https://forum.qoder.com/t/introducing-qbot-your-24-7-ai-team/14445",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Claude Managed Agents for Amazon Bedrock (preview), plus Claude on-premises in AWS AI Factories",
+      "summary": "AWS and Anthropic launched Claude Managed Agents for Amazon Bedrock in preview: Anthropic's agent harness run as a managed AWS service, where Claude plans, writes and runs code, calls tools and keeps memory between sessions while tools and code stay in your AWS account. Claude models are also now available on-premises through Bedrock in AWS AI Factories, and Claude Code can be pointed at them.",
+      "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Gemini 4 Live: over 3x faster voice responses and 2,000+ voices in the Gemini Live API",
+      "summary": "Google introduced Gemini 4 Live and Gemini 4 Live Translate. Google says Gemini 4 Live cuts time to first audio by over 3x versus Gemini 3.8 Live and adds an optional high thinking level, custom voice replication (Tier 3 projects) and proactive video. Developers get more than 2,000 preset voices in Google AI Studio and the Gemini Live API, and Gemini 4 Live is in preview in Antigravity.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Flint v1.1 open coding model free on Vercel AI Gateway",
+      "summary": "Recursive's Flint v1.1 is now free on Vercel AI Gateway, replacing Flint v1. It is an open-weight mixture-of-experts model for coding agents (39.8B total parameters, 2.5B active) with a 262K-token context window. Vercel says it improves terminal tasks and MCP tool use and makes far fewer unexecutable tool-call errors across harnesses.",
+      "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Vercel MCP can now run AI Gateway models for text, images, decisions and extraction",
+      "summary": "Vercel MCP adds four tools that let your coding agent call AI Gateway models directly: text generation, image generation (up to 4 images per prompt), typed decisions for classifying or scoring, and field extraction from text, PDFs and images. They use your existing Vercel MCP sign-in, so there's no separate API key, and usage comes from your team's AI Gateway credits.",
+      "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Lovable: monthly credit limits for automations and a check-in before credits run out",
+      "summary": "You can now set a monthly credit limit on a Lovable automation; once it hits the limit, its runs are skipped until next month while the schedule stays active. On Pro and Business, Lovable pauses a Build mode message to check in when your credits may run out before the next refill, letting you keep working or have it finish up. The Security view also now shows which vulnerable packages actually affect your app.",
+      "url": "https://docs.lovable.dev/changelog",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "GitHub Copilot CLI 1.0.119: move a session to another folder mid-session and auto-resume after a terminal restart",
+      "summary": "Copilot CLI 1.0.119 adds an optional Change session directory tool that lets the agent move the session to another existing folder without reloading project settings, and saved local sessions now resume automatically when a terminal that supports the Program Resume Protocol restarts. Plugin updates skip unchanged plugins, and pressing Up recalls prompts you cancelled before they were sent.",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.119",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "Orca 1.4.287: opt-in Antigravity usage meter, faster Windows startup and update controls",
+      "summary": "Orca, Stably AI's free open-source desktop app for running CLI coding agents side by side, shipped 1.4.287. It brings back the Antigravity usage meter behind an off-by-default toggle, speeds up cold start on Windows, makes native chat reopening and rewinds more reliable, and adds Off/Check/Install update controls plus a setting to check for agent CLI updates.",
+      "url": "https://github.com/stablyai/orca/releases/tag/v1.4.287",
+      "verified": "2026-12-03"
+    },
+    {
+      "date": "2026-12-02",
+      "name": "AWS Ops Agent code change risk analysis is generally available",
+      "summary": "AWS Ops Agent (formerly DevOps Agent) can now review code changes for production risks before they deploy, checking whether a change will break metrics and alarms, be blocked by IAM or resource policies, or break data flows. You can run it from chat, custom agents, webhooks or MCP, or switch on automatic pull request analysis, with fast static analysis or deeper verification testing per branch. It's free until 2 February 2027.",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/",
+      "verified": "2026-12-03"
+    },
     {
       "date": "2026-12-02",
       "name": "OpenAI Codex CLI 0.173: aligned status lines and PreToolUse hooks that can block a tool",
@@ -1386,5 +1484,5 @@
       "verified": "2026-11-04"
     }
   ],
-  "lastVerified": "2026-12-02"
+  "lastVerified": "2026-12-03"
 }
