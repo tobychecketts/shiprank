@@ -90,7 +90,7 @@
    ],
    "notes": {
     "OpenAI API": "Cheapest listed: gpt-5-nano at $0.05 input / $0.40 output per 1M tokens.",
-    "Anthropic API": "Cheapest listed: Claude Haiku 5.5 at $0.10 input / $0.50 output per 1M (prompts up to 100k tokens). Small free credits for new users.",
+    "Anthropic API": "Cheapest listed: Claude Haiku 5.5 at $0.10 input / $0.50 output per 1M (prompts up to 100k tokens). No free credits for new accounts; minimum credit purchase is $5 (checked 7 Dec 2026).",
     "Google Gemini API": "Free tier on some models. We didn't verify the cheapest paid Gemini model.",
     "OpenRouter": "One key for many models; per-model prices not compared here."
    },

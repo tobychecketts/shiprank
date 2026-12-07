@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "tools": [
     {
       "name": "Grok Build",
@@ -232,19 +232,19 @@
       "rank": 2,
       "url": "https://www.anthropic.com/api",
       "bestFor": "Coding and agentic workloads",
-      "pricing": "Free tier: Small free credits for new users · Entry: From $0.10 per 1M input tokens (Haiku 5.5); Sonnet 5 $2/$10 per 1M in/out",
+      "pricing": "Free tier: No (new accounts don't get free credits; $5 minimum credit purchase) · Entry: From $0.10 per 1M input tokens (Haiku 5.5); Sonnet 5.5 $2/$10 per 1M in/out",
       "pros": [
         "Strong tool use"
       ],
       "cons": [
         "Rate limits on new accounts"
       ],
-      "freeTier": "Small free credits for new users",
-      "entryPrice": "From $0.10 per 1M input tokens (Haiku 5.5); Sonnet 5 $2/$10 per 1M in/out",
+      "freeTier": "No (new accounts don't get free credits; $5 minimum credit purchase)",
+      "entryPrice": "From $0.10 per 1M input tokens (Haiku 5.5); Sonnet 5.5 $2/$10 per 1M in/out",
       "pricingUrl": "https://docs.anthropic.com/en/docs/about-claude/pricing",
-      "pricingNote": "USD; new Claude Fable 5.2 is $8/$40 per 1M in/out",
+      "pricingNote": "USD; Opus 5.5 $4/$20 and Claude Fable 5.2 $8/$40 per 1M in/out",
       "rankReason": "Top choice for coding/agent workloads; ranked just behind OpenAI on breadth",
-      "lastChecked": "2026-11-22"
+      "lastChecked": "2026-12-07"
     },
     {
       "name": "Google Gemini API",
@@ -325,7 +325,7 @@
       "pricingUrl": "https://www.builder.io/pricing",
       "pricingNote": "Pro includes 500 credits/month; extra credits $25 per 500; Team $40/user/month",
       "rankReason": "Maps designs to your own components, more setup",
-      "lastChecked": "2026-11-22",
+      "lastChecked": "2026-12-07",
       "affiliate": true
     },
     {
@@ -510,6 +510,153 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-06",
+      "name": "Qwen Code 0.29.5: a shared JavaScript REPL per session and a locked-down shell for hosted agents",
+      "summary": "Alibaba's open-source Qwen Code agent shipped 0.29.5. A session-scoped JavaScript REPL tool mode now shares one QuickJS runtime across calls in the same live session, and an opt-in confined Shell profile for Hosted Agent Sessions runs commands with read-only images, private temp storage and no networking. Extension packages can declare per-server MCP trust behind a fail-closed operator policy, and large session transcripts index faster thanks to a multi-threaded Rust pruner.",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-05",
+      "name": "MCP reference servers v2.7.0: 32 security fixes, 5 of them critical, for git, filesystem and fetch",
+      "summary": "The Model Context Protocol reference servers shipped v2.7.0, fixing 32 security advisories: 5 critical, 11 high, 9 medium and 7 low. Most (20) are in mcp-server-git, where a repository could get its own filters, hooks or gpg program run, or reach files outside --repository; the rest are in the filesystem, fetch, memory and everything servers. Upgrade to mcp-server-git 2026.12.5, mcp-server-fetch 2026.12.5 and server-filesystem 2.4.2, because earlier versions remain affected.",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Claude Code 2.1.337: install plugins straight from a git address and run skills in the background",
+      "summary": "Claude Code 2.1.337 adds /plugin install <git address> in the terminal: paste a git@, https:// or owner/repo address to install a plugin and use it right away. A running skill can now be sent to the background with \"Run in background\" in Desktop, cloud and Remote Control sessions, and hooks now see a built_in flag on Claude Desktop's own MCP servers. It also fixes Claude losing the git branch after a compaction in slow repos and multi-line commands copied from replies not running correctly in shell mode.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "GitHub Copilot CLI 1.0.121: install plugins from ZIP archives with SHA-256 checks, and stricter approval for git branch commands",
+      "summary": "GitHub Copilot CLI 1.0.121 can install marketplace plugins from HTTPS ZIP archives, with optional SHA-256 verification. Commands that create, modify or delete Git branches or tags now follow normal shell approval rules instead of being treated as read-only, and in plan mode Assisted Permissions no longer treats a request to make changes as approval to proceed. A new transparentBackground setting keeps your terminal's background with the GitHub theme.",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.121",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "OpenCode 2.4.5: MCP servers survive dropped connections, plus a new Question UI and Run now for automations",
+      "summary": "OpenCode 2.4.5 keeps an MCP server's tools available when it drops and reconnects on the next call, and new sessions start with each server's saved tool list instead of waiting for it to connect. Desktop gets a new Question UI for answering an agent's questions with a click or number key, and a Run now button for timer automations that doesn't move the schedule. Releases now bundle ripgrep 16.0.0, and with no default model set, OpenCode uses the model from your most recent session.",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Qwen4-35B-A3B: Alibaba's open-weight multimodal model with a 1M-token context, on Hugging Face",
+      "summary": "The Alibaba Qwen Team released Qwen4-35B-A3B on Hugging Face under Apache-2.0. It is a natively multimodal mixture-of-experts model with about 35B main parameters and about 3.8B active per token, takes text, image and video input, and has a 1M-token context window. Hugging Face shipped day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers and Inference Endpoints, with BF16, FP8 and GGUF checkpoints for running it locally.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Microsoft Copilot Code (Preview): describe an app in plain language and build it on your Windows PC",
+      "summary": "Microsoft's Copilot Code (Preview) in the Copilot app on Windows builds apps, websites and scripts from a plain-language description, asks questions when it needs detail and shows a live preview, with the code one click away. It is now available to Windows Insiders in the US and Canada with a personal Microsoft account on Microsoft 365 Premium or Pro, and uses your AI usage allowance. You can pick an Anthropic or OpenAI model or leave it on Auto, and by default it asks before running commands, going online or deleting files.",
+      "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "GitHub Copilot in VS Code, November releases: agents can use your browser, plus Inbox mode and chat windows",
+      "summary": "GitHub rounded up VS Code 1.145 to 1.148. Browser Use, in preview, lets Copilot work directly in your default Chrome or Edge browser, including signed-in sessions, after you install the GitHub Copilot browser extension. The integrated browser can now preview apps on remote agent hosts and remote HTML files over SSH, WSL and Dev Containers. An experimental Inbox mode brings agent sessions that need attention to the top, and chats can open in their own windows (preview).",
+      "url": "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Vercel AI Gateway: Tinsel Alpha coding model free during its stealth preview",
+      "summary": "Tinsel Alpha is on Vercel AI Gateway as a stealth preview, free to use during the stealth period. Vercel describes it as a small model built for repeated coding subtasks and tool calling, meant to take focused edits, tool calls and checks while a larger reasoning model plans. Use stealth/tinsel-alpha as the model name through the AI SDK, the OpenAI- or Anthropic-compatible APIs, or a coding agent connected to AI Gateway. It does not support Zero Data Retention.",
+      "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Vercel Sandbox now supports Arm (public beta)",
+      "summary": "Vercel Sandbox now supports arm64 in public beta in the iad1 region, so you can use linux/arm64 container images without cross-building for amd64 or run Arm binaries directly. Pass architecture: \"arm64\" when creating a sandbox; the default stays amd64. The universal, node, python and ubuntu managed images now include arm64 builds, and you need @vercel/sandbox 5.2.0 or the latest CLI.",
+      "url": "https://vercel.com/changelog/vercel-sandbox-now-supports-arm",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Vercel Token Pass adds Amazon Ergo 1.0 for agentic coding",
+      "summary": "Amazon's open-weight Ergo 1.0 is now a featured model in Vercel Token Pass, with a 1M-token context window, tool calling and Zero Data Retention. Token Pass is an Early Access subscription for Pro teams: $30 per team per month gets $150 of monthly credit to use in any coding agent or app connected to AI Gateway. Select amazon/ergo-1.0 in your connected agent's model picker.",
+      "url": "https://vercel.com/changelog/amazon-ergo-1-0-is-now-available-in-token-pass",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Vercel CLI supports OIDC token exchange, so CI no longer needs long-lived tokens",
+      "summary": "Vercel CLI can now swap OIDC tokens from trusted workloads, including GitHub workflows, for short-lived CLI access tokens (Workload Identity Federation), a more secure alternative to long-lived Personal Access Tokens. Your team's OIDC policies control what each token can do. Add a Vercel CLI policy under Settings, Build and Deployment, OIDC Policies, or with the new vercel oidc-policies command. Vercel recommends moving CI/CD workflows off PATs, though some CLI commands still need a user token.",
+      "url": "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-04",
+      "name": "Gemini API: durable SSD caching for Gemini 4 models at no extra storage fee",
+      "summary": "Gemini 4 models can now keep evicted implicit cache prefixes in encrypted durable storage (SSD) for up to 12 hours, which Google says raises cache hit rates, at no extra storage fee. Projects with an approved zero data retention exception stay on in-memory caching.",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "Claude Code 2.1.336: searchable /help, clickable files in the Desktop terminal and fixes for big diffs",
+      "summary": "Claude Code 2.1.336 adds search to the command lists in /help, clickable file names and labelled links in Claude Code Desktop's terminal on macOS and Linux, and a line telling you when automatic compaction gives up. You can answer an in-process agent teammate's permission prompt from Remote Control. It fixes a freeze when an edit changed thousands of lines and a delay of up to 25 seconds before tools appear from some HTTP MCP servers, and adds hooks and a status line to settings from Anthropic's Enterprise Admin Console.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "GitHub Copilot CLI 1.0.120: steer or queue follow-ups, and no sign-in again after a plan change",
+      "summary": "GitHub Copilot CLI 1.0.120 keeps messages in order when you send a follow-up before the first prompt starts: Enter steers the first prompt's turn and Ctrl+Q queues the follow-up. The CLI now recovers on its own from authorization errors caused by a plan change, so you can keep prompting without signing in again. It also adds a repeatable --extension-preload flag for trusted Node.js modules, a --blind option that hides the model during blind evaluations, and one-time approval of a user-installed extension for all folders.",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.120",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "Copilot code review can flag vulnerable dependencies and license problems in pull requests (preview)",
+      "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it. The dependency scan checks added or updated packages against reviewed advisories in the GitHub Advisory Database and names the advisory, severity and first patched version; the license scan comments when a package's license is outside a built-in set of commonly allowed open source licenses. Both are in public preview, off by default, available on Copilot Pro, Pro+, Max, Business and Enterprise, and add to the AI credits a review uses.",
+      "url": "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "Copilot connectors: 17 more services, including Azure DevOps, Trello, Cypress and PlanetScale",
+      "summary": "GitHub added 17 more services you can connect to Copilot through connectors, which are GitHub-verified MCP servers, joining more than 30 already supported such as Slack, Figma and Sentry. New ones include Algolia, Attio, Azure DevOps, BrowserStack, ClickHouse, Cypress, PlanetScale, Sanity, Semgrep, Todoist and Trello. Connect them once from the Copilot app, Copilot CLI (/mcp, Connectors tab), VS Code's Agents window or github.com. Connectors are in public preview for all Copilot plans.",
+      "url": "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "MiniMax M4: 2.74T-parameter multimodal model with a 1M-token context, $0.80/$3.10 per 1M tokens",
+      "summary": "MiniMax released M4, a natively multimodal mixture-of-experts model with 2.74 trillion total parameters, 66 billion active per token and a 1-million-token context window, which MiniMax calls the most intelligent model it has trained. It is available on the MiniMax API (model ID MiniMax-M4), M Plan and MiniMax Code, with model weights to follow after safety evaluations. API pricing is $0.80 per 1M input tokens and $3.10 per 1M output tokens, with cached reads at $0.05.",
+      "url": "https://www.minimax.io/blog/m4",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "Lovable: build an app from Google Sheets, Docs or Slides, and ask Lovable to change your DNS records",
+      "summary": "You can now build a Lovable app from the Google Sheets, Docs or Slides file you are working in with the Lovable add-on for Google Workspace: install it from the Google Workspace Marketplace and describe what you want in its sidebar. Building with the add-on uses credits. On Pro, Business and Enterprise plans, workspace admins and owners can also ask Lovable to add, change or delete DNS records on a domain bought through or transferred to Lovable, approving each change in a card first.",
+      "url": "https://docs.lovable.dev/changelog",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "Devin Desktop (Windsurf) 3.16.16: play audio in chat and send Design Mode selections with one shortcut",
+      "summary": "Devin Desktop 3.16.16 lets you click an audio file Devin attached in chat to play it without downloading it. In Design Mode, Cmd+Enter (macOS) or Ctrl+Enter (Windows and Linux) sends the selected element and caption straight to Devin, and Cloud setup now shows how to connect your project's repository if your organization hasn't yet. Desktop also uses less CPU when a session is working in an unfocused window.",
+      "url": "https://docs.devin.ai/desktop/changelog",
+      "verified": "2026-12-07"
+    },
+    {
+      "date": "2026-12-03",
+      "name": "Gemini API: change system instructions and tools mid-conversation without losing the prompt cache (preview)",
+      "summary": "The Gemini Interactions API now supports system_input steps in public preview (v1beta), so you can send new system instructions or add and remove function tools mid-conversation without invalidating the prompt cache. It works with the Gemini 4 models gemini-4-carbon, gemini-4-neon and gemini-4-hydrogen.",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "verified": "2026-12-07"
+    },
     {
       "date": "2026-12-03",
       "name": "Claude Code 2.1.335: add remote MCP servers as claude.ai connectors, click-to-view files and /desktop on Linux",
@@ -1405,84 +1552,7 @@
       "summary": "Free Apache-2.0 plugin for Claude Code (2.1.308+) with a live dashboard of agent and subagent activity, token and cost visibility, and a 'Done Gate' that checks for failed tests or unfinished tasks before the agent says it's done.",
       "url": "https://github.com/codenotary/agentmon-live",
       "verified": "2026-11-10"
-    },
-    {
-      "date": "2026-11-06",
-      "name": "Cursor: voice chat with agents",
-      "summary": "Talk to Cursor agents in a realtime voice call from the Agents Window, IDE, web or Cursor for iOS. The voice agent hands coding work to the chat agent and gives spoken progress updates; runs on Grok Voice, with zero data retention in Privacy Mode.",
-      "url": "https://cursor.com/changelog",
-      "verified": "2026-11-08"
-    },
-    {
-      "date": "2026-11-06",
-      "name": "@GitHub in Slack and Teams (GA)",
-      "summary": "Mention @GitHub in Slack or Teams to investigate bugs, create issues, implement changes and open pull requests from a conversation. Adds Canvas in Teams for reviewing plans, diffs and previews, plus automatic repo detection.",
-      "url": "https://github.blog/changelog/2026-11-06-github-copilot-in-slack-and-teams-is-generally-available",
-      "verified": "2026-11-08"
-    },
-    {
-      "date": "2026-11-06",
-      "name": "OpenAI Codex CLI 0.167: agent command center",
-      "summary": "OpenAI's Codex CLI rust-v0.167.0 adds codex agents --no-daemon for an agent command center with unread markers, lets you switch backends from the session picker without losing drafts, and adds local image previews plus a Google Cloud Vertex AI setup path.",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0",
-      "verified": "2026-11-07"
-    },
-    {
-      "date": "2026-11-06",
-      "name": "Claude Code 2.1.319: background MCP tasks + deny-instead-of-prompting",
-      "summary": "Anthropic's Claude Code 2.1.319 backgrounds MCP tool calls that run as tasks, adds permissions.denyInsteadOfPrompting so a blocked tool call fails closed instead of waiting, and ships /claude-api latency-optimize plus CLAUDE_CODE_DISABLE_FEATURE_FLAGS. It also hardens auto mode behind LLM gateways and fixes sandbox-escape and Bash permission-bypass bugs.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.319",
-      "verified": "2026-11-07"
-    },
-    {
-      "date": "2026-11-05",
-      "name": "Hermes Agent v0.23.0: full Desktop workspace in a browser",
-      "summary": "NousResearch's open-source Hermes Agent can now serve its full Desktop workspace in a browser tab from your own gateway (off by default). One gateway owns every session, and the release adds /rewind, pluggable delegation, plugin auto-updates and spend limits for paid MCP tools. Check the breaking changes before upgrading.",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.0",
-      "verified": "2026-11-09"
-    },
-    {
-      "date": "2026-11-05",
-      "name": "Cursor: Build Live Apps from cloud agents",
-      "summary": "Cursor cloud agents can scaffold a web app, spin up Postgres when needed, configure Cursor SSO auth, run publish-time security checks, and return a live shareable link. Available on paid plans with cloud agents enabled; local agents cannot publish.",
-      "url": "https://cursor.com/changelog/build-live-apps",
-      "verified": "2026-11-07"
-    },
-    {
-      "date": "2026-11-04",
-      "name": "Perplexity Teammates (research preview)",
-      "summary": "Always-on agents built on Perplexity Computer that own ongoing work: they plan tasks, coordinate other agents, watch connected tools like Slack, GitHub and Linear, and follow up on things like PR review comments. Research preview on the web for individual Perplexity Max subscribers.",
-      "url": "https://www.perplexity.ai/hub/blog/teammates-are-agents-for-complex-ongoing-work",
-      "verified": "2026-11-09"
-    },
-    {
-      "date": "2026-11-04",
-      "name": "GitHub Copilot in Xcode's coding assistant (public preview)",
-      "summary": "GitHub Copilot is now available inside Xcode's built-in coding assistant as a public preview starting with Xcode 27.3 beta on macOS Tahoe 26.6+. The existing Copilot for Xcode extension remains a separate option; all Copilot plans are supported.",
-      "url": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant/",
-      "verified": "2026-11-07"
-    },
-    {
-      "date": "2026-11-04",
-      "name": "Claude Code 2.1.318: cloud sessions without a repo + sign-in expiry warnings",
-      "summary": "Anthropic's Claude Code 2.1.318 lets a cloud session on an Anthropic-hosted environment start with no repository picked, shows when a stored claude.ai sign-in ends (in claude auth status and claude -p JSON, plus a warning 10 days before), and adds an effort option for quick side jobs. It also fixes lost --continue history, macOS stalls with many Bash commands, and config and login corruption on shared network home directories.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.318",
-      "verified": "2026-11-04"
-    },
-    {
-      "date": "2026-11-03",
-      "name": "Vercel Security Review (public beta)",
-      "summary": "Vercel Security Review is in public beta for Pro and Enterprise teams. Once enabled, every push to a connected GitHub repo is reviewed for vulnerabilities, with findings (summary, suggested fix and AI-rated severity) in a Vulnerabilities dashboard, a GitHub check and PR comments. Fix with Vercel Agent opens a PR, or pull findings into your own coding agent with vercel security vulnerabilities. Reviews are free until 10 November 2026, then billed at the Vercel Agent rate.",
-      "url": "https://vercel.com/changelog/vercel-security-review-public-beta",
-      "verified": "2026-11-04"
-    },
-    {
-      "date": "2026-11-03",
-      "name": "GitHub Copilot in JetBrains Air",
-      "summary": "GitHub Copilot is now available as an agent in JetBrains Air through the Agent Client Protocol. Pick Copilot in Air's agent picker to delegate coding tasks on your existing Copilot subscription, track several agent sessions in parallel and review changes next to your code. Cloud tasks run in isolated containers through Air Teams and use your Copilot plan rather than JetBrains AI credits.",
-      "url": "https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air/",
-      "verified": "2026-11-04"
     }
   ],
-  "lastVerified": "2026-12-03"
+  "lastVerified": "2026-12-07"
 }
