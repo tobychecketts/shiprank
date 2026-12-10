@@ -146,7 +146,7 @@
    ],
    "notes": {
     "GitHub Copilot": "The free plan includes 2,000 code completions a month plus limited chat and agent use, and it runs inside VS Code, the editor most tutorials use. Pro is $10/month.",
-    "Replit": "There's nothing to install: you write, run and host code in the browser, and Free Mode lets you start without paying. The Core plan is $20/month ($18 billed annually).",
+    "Replit": "There's nothing to install: you write, run and host code in the browser, but new sign-ups no longer get a free plan (eligible users can try Core free for 3 days). The Core plan is $20/month ($18 billed annually).",
     "Grok Build": "Formerly Cursor. The most popular AI editor and our #1 overall. The free plan has limited agent and chat requests. Plus ($8/month) only includes Grok models, and Premium ($30/month) adds cloud agents and other providers' models at API list price.",
     "Windsurf": "Windsurf is now called Devin Desktop, and its plans carried over unchanged. It's built around running several agents at once, which is more than most beginners need.",
     "Claude Code": "Claude Code isn't included on Claude's Free plan. It needs Pro ($20/month, or $17/month billed annually) or above. It's a superb agent, but it's terminal-first, which is a hurdle on day one."
@@ -529,7 +529,7 @@
    "notes": {
     "Lovable": "Free: 5 build credits a day (up to 30 a month). Pro: $25/month for 100 credits. Priced per workspace, so you can invite others at no extra cost.",
     "Bolt.new": "Free: 1M tokens a month with hosting included, but Bolt branding on your site. Pro ($25/month) adds custom domains and removes the branding.",
-    "Replit": "Free Starter plan with a daily Agent allowance and one published app, which goes offline after 30 days. Core ($20/month) gives unlimited published apps.",
+    "Replit": "No free plan for new sign-ups since November 2026; eligible users can try Core free for 3 days. Core ($20/month) gives unlimited published apps.",
     "v0": "Free: 7 messages a day. It writes React/Next.js code, so it suits you best if you're willing to learn a little.",
     "Figma Make": "Best if you start from a design. It's on Figma's free Starter plan with daily AI credit limits."
    },

@@ -71,7 +71,7 @@
    "faq": [
     [
      "Which has the most generous free tier?",
-     "They measure usage differently, so there's no straight answer. Checked 10 Nov 2026: Lovable gives 5 build credits a day (up to 30 a month), Bolt.new gives 1M tokens a month (300K a day), v0 gives 7 messages a day, and Replit's free Starter plan has a daily Agent allowance and one published app."
+     "They measure usage differently, so there's no straight answer. Checked 10 Nov 2026: Lovable gives 5 build credits a day (up to 30 a month), Bolt.new gives 1M tokens a month (300K a day), v0 gives 7 messages a day, and Replit closed its free Starter plan to new builders in November 2026 (eligible new users get a 3-day free trial of Core; checked 10 Dec 2026)."
     ],
     [
      "How much is Lovable Pro?",
@@ -243,7 +243,7 @@
     "Replit"
    ],
    "verdict": "Pick <b>Lovable</b> for the quickest path from an idea to a polished web app. Pick <b>Replit</b> if you want building, databases and publishing in one place, and want the cheaper paid plan (Core is $20/month against Lovable's $25). Replit's free plan is fine for a first try, but your one free published app goes offline after 30 days.",
-   "body": "<h2>The main differences</h2><ul><li><b>Free plans.</b> Lovable's free plan gives 5 build credits a day (up to 30 a month). Replit's free Starter plan gives a daily Agent allowance and one published app, which carries a \"Made with Replit\" badge and goes down after 30 days.</li><li><b>Paid plans.</b> Replit Core is $20/month ($18 billed annually) and includes $20 of monthly credits and unlimited published apps. Lovable Pro is $25/month for 100 credits.</li><li><b>Connecting other services.</b> On Replit, third-party connectors like Stripe and Google need Core. Lovable's paid credits also cover AI features built into your app.</li></ul><p>See the full <a href=\"@/best/app-builders/\">app builder ranking</a> or our guide to <a href=\"@/guides/best-ai-coding-tool-for-non-developers/\">AI coding tools for non-developers</a>.</p>",
+   "body": "<h2>The main differences</h2><ul><li><b>Free plans.</b> Lovable's free plan gives 5 build credits a day (up to 30 a month). Replit's free Starter plan closed to new builders in November 2026; eligible new users get a 3-day free trial of Core instead (checked 10 Dec 2026).</li><li><b>Paid plans.</b> Replit Core is $20/month ($18 billed annually) and includes $20 of monthly credits and unlimited published apps. Lovable Pro is $25/month for 100 credits.</li><li><b>Connecting other services.</b> On Replit, third-party connectors like Stripe and Google need Core. Lovable's paid credits also cover AI features built into your app.</li></ul><p>See the full <a href=\"@/best/app-builders/\">app builder ranking</a> or our guide to <a href=\"@/guides/best-ai-coding-tool-for-non-developers/\">AI coding tools for non-developers</a>.</p>",
    "who": {
     "Lovable": "Non-coders who want the fastest route to a finished-looking web app.",
     "Replit": "People who want build, database and hosting in one product, and may grow into its more powerful paid Agent modes."
@@ -251,7 +251,7 @@
    "faq": [
     [
      "Is Replit free?",
-     "Yes, the Starter plan is free with no time limit. It includes a daily Agent allowance, monthly cloud credits and one published app that goes down after 30 days (Replit docs, checked 10 Nov 2026)."
+     "Not for new sign-ups. As of November 2026 the free Starter plan is no longer available to new builders; eligible new users can try Replit Core free for 3 days. Existing Starter users keep a limited Free Mode allowance, monthly cloud credits and one published app that goes down after 30 days (Replit docs, checked 10 Dec 2026)."
     ],
     [
      "Which is cheaper, Lovable or Replit?",
