@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "tools": [
     {
       "name": "Grok Build",
@@ -184,7 +184,7 @@
       "pricingUrl": "https://developers.openai.com/codex/pricing",
       "pricingNote": "Pro from $100/month (tiers at $100, $200 or $500); Business $20/user/month billed annually ($25 monthly, 2+ users); API-key use billed at API rates",
       "rankReason": "Strong agent with parallel cloud tasks; close second",
-      "lastChecked": "2026-11-25"
+      "lastChecked": "2026-12-14"
     },
     {
       "name": "Devin",
@@ -366,7 +366,7 @@
       "pricingUrl": "https://supabase.com/pricing",
       "pricingNote": "Additional projects from $10/month",
       "rankReason": "Default backend for vibe-coded apps (Lovable/Bolt integration)",
-      "lastChecked": "2026-11-24"
+      "lastChecked": "2026-12-14"
     },
     {
       "name": "Netlify",
@@ -510,6 +510,146 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-13",
+      "name": "Qwen Code 0.30.0: sub-sessions in their own Git worktree, and qwen serve spreads sessions across processes",
+      "summary": "Qwen Code 0.30.0 lets local sub-sessions use isolation: \"worktree\" to edit a separate Git checkout based on the parent's committed HEAD. qwen serve now shards active sessions across several ACP child processes (8 sessions per child by default, set with --max-sessions-per-child), and the daemon's default cap on live sessions per workspace rises from 32 to 128. Hooks can be disabled one by one and get a session circuit breaker, and the Web Shell adds an on-demand AI title button and faster cross-session search across up to 256 workspaces.",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-12",
+      "name": "Decision models in GitHub Copilot (public preview): fast yes/no, multiple-choice and scoring calls for agents",
+      "summary": "GitHub Copilot adds decision models in public preview for programmatic and headless use on all Copilot plans. They answer structured yes-no, multiple-choice and scoring questions with a probability for each answer in one pass, for routing and classification in agents and workflows. The Copilot SDK's decisions.ask RPC takes up to 32 questions over shared context in one request (models include gpt-6-luna-decisions and microsoft-decision-1-1), and copilot -p --decision works from scripts with piped input. They do not appear in interactive model pickers.",
+      "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "GPT-6.3 Astra: OpenAI's new flagship for coding and design, with audio and video understanding and Persistent mode",
+      "summary": "OpenAI released GPT-6.3 Astra in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and in the API as gpt-6.3-astra. API prices are unchanged from GPT-6.2 Astra: $8 input, $0.40 cached input and $40 output per million tokens. It can understand audio and video directly, and a new Persistent mode in Codex and the Responses API lets it work on one request for hours, up to 24 hours in the API. OpenAI says Plus, Pro and Business users get 3x more GPT-6.3 Astra usage than they had with GPT-6.2 Astra.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "GPT-6.3 Astra in GitHub Copilot",
+      "summary": "GPT-6.3 Astra is generally available in GitHub Copilot for Copilot Pro+, Max, Business and Enterprise users, in VS Code, Visual Studio, Copilot CLI, the coding agent, the Copilot app, github.com, GitHub Mobile, JetBrains IDEs, Xcode and Eclipse. GitHub says that in early testing it matched or beat GPT-6.2 Astra on terminal tasks while using significantly fewer tokens and steps. It is billed at provider list pricing under usage-based billing, and the rollout is gradual.",
+      "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Claude Code 2.1.346: sandboxed commands can create git repos on macOS, plus many compaction and subagent fixes",
+      "summary": "Claude Code 2.1.346 adds sandbox.allowNewRepositories for macOS, so sandboxed commands can clone or create git repositories inside your project, and warns when uninstalling a plugin may have left its saved options or secrets behind. It fixes Claude often ignoring your next message after you press Esc on /compact, long conversations failing with \"Prompt is too long\" after a large CLAUDE.md changes, subagents ending early without a result, and deleting a background session also deleting a worktree another session uses.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "GitHub Copilot CLI 1.0.125: copilot sessions list, and follow-up messages from ACP clients mid-turn",
+      "summary": "GitHub Copilot CLI 1.0.125 adds copilot sessions list to list local or remote sessions without opening the interactive CLI, with --json output for scripts. ACP clients can send follow-up messages during an active turn without cancelling it, and pressing i on a Connector in /config mcp shows its documentation. MCP servers from repository plugins and project agents can no longer read your stored MCP secrets, and MCP tool calls no longer hang while a server starts or reauthorizes.",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.125",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "OpenAI Codex CLI 0.177: mention ChatGPT plugins in Cloud, and switch conversations without losing live output",
+      "summary": "Codex CLI 0.177.0 lets you search installed ChatGPT plugins with /plugins in Cloud and mention them with autocomplete, and switch between conversations, side chats and Command Center tasks while keeping live output and editor state. Vim mode supports numeric counts such as 3w and 2dd, OpenTelemetry signals can be exported through your managed gateway, and steering messages sent during automatic compaction now reach the next model request.",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Lovable can browse websites for you while signed in to your accounts, plus GPT-6.3 Astra and Seedream 5.5 for app AI",
+      "summary": "Lovable can now browse websites for you, signed in to your own accounts, in a cloud browser it runs or in your own Chrome-based browser with the Lovable extension. It asks before a consequential step you did not ask for, such as paying, never reads your passwords, and hands the browser to you for sign-in codes; browser work counts as chat usage. Your app's AI features can also use GPT-6.3 Astra (same AI gateway rate as GPT-6.2 Astra) and ByteDance's Seedream 5.5 image model.",
+      "url": "https://docs.lovable.dev/changelog",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Supabase Realtime Replay is generally available: persist and replay Broadcast messages",
+      "summary": "Supabase Realtime Replay is generally available. You can now persist messages sent over WebSocket or the REST API (persist: true keeps them 72 hours, or set a shorter ttl), stored as rows in realtime.messages in your own Postgres database. Clients joining a private channel with replay get the latest messages first, up to 100 (previously 25), a separate persistence RLS policy controls who can store messages, and ack: true confirms each write. persist needs supabase-js 2.119.0 or later.",
+      "url": "https://supabase.com/changelog",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Vercel will require two-factor authentication for every account by 20 January 2027",
+      "summary": "From 20 January 2027 every Vercel account must have an authenticator app set up for two-factor authentication, rolled out in stages starting with Enterprise teams. Once it applies, you need 2FA before you can keep using the Vercel dashboard, CLI or API, so Vercel advises checking accounts whose personal access tokens are used in CI/CD pipelines or scripts. Team owners can already review members without 2FA and require it for their team.",
+      "url": "https://vercel.com/changelog/two-factor-authentication-required-for-all-vercel-accounts-by-january-20-2027",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Kiro Crew 0.15.0: one stream for Crew API events, and Codex, OpenCode and Copilot CLI harnesses on native Windows",
+      "summary": "Kiro Crew 0.15.0 lets you follow Crew API events and approvals from one stream and run the Codex, OpenCode and GitHub Copilot CLI harnesses on native Windows. You can also pause a Bot and see what it spends, browse every memory on the Memory Graph, and approve the commands and tools an app uses. Behaviour changes include agents no longer being able to change your hooks and Memory Index Mode being on by default.",
+      "url": "https://kiro.dev/changelog/",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Google Antigravity App 2.40: enterprise admin controls, automatic remote SSH server upgrades and seven partner plugins",
+      "summary": "Google Antigravity App v2.40.0 enforces organization admin policies for Remote Control, remote agents, remote permission presets and allowed models, and MDM settings that disable browser access now turn off the built-in browser and browser agent. Connecting to a remote SSH host with an older server upgrades it to match your app, heavily rewritten files open faster in diff tabs, and seven partner plugins join the Marketplace, including an AppSec plugin from Palo Alto Networks. It also adds a browser tab mute toggle and a scroll-to-top button.",
+      "url": "https://antigravity.google/docs/changelog/",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Gemini API: Gemini 4 prompt caching and pricing changes coming on 12 January 2027",
+      "summary": "Google says that from 12 January 2027, cache writes on all Gemini 4 models will cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable, with a default minimum 5-minute TTL for the 95% read discount (cached reads at 0.05x). The changelog links to details and how to opt out ahead of time.",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Claude Code 2.1.345: resume failed or stopped workflows, Shift-click text selection and a fast-mode credits notice",
+      "summary": "Claude Code 2.1.345 lets you resume workflows that failed or that you stopped by pressing p in /workflows, without re-running agents that had finished. It adds Shift-click text selection in fullscreen mode, a notice that fast mode draws from usage credits, and Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in in /login for enterprise organizations. It fixes npm install on Node.js 18 and 20 installing an old June version, and conversations stuck on \"Prompt is too long\" when MCP tools are too large for one request.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Programmatic tool calling in GitHub Copilot (public preview): the model writes a short program to chain tool calls",
+      "summary": "GitHub Copilot can now let the model write a short JavaScript program, run through a run_program tool, to chain dependent tool calls, loop over items and filter large outputs, returning only the final result. GitHub says fewer model round trips mean faster multi-step tasks and lower token spend. Programs run in a restricted local JavaScript environment and still go through your permission prompts, hooks and sandbox. It is off by default in public preview for all Copilot plans, in Copilot CLI 1.0.123+, the Copilot app 1.7.0+, VS Code 1.150.0+ and the Copilot SDK 2.0.11+.",
+      "url": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Image generation in GitHub Copilot is generally available",
+      "summary": "You can now describe an image in a Copilot chat and get a file saved to your project, such as a prototype mockup or a README illustration. Copilot uses GPT Image 2.5 Flare, previews the image in the conversation and lets you ask for edits, with an optional visible \"Made with AI\" watermark. It works for Copilot Pro, Pro+, Business and Enterprise in VS Code, the Copilot app, Copilot CLI and Copilot in the cloud on github.com, and is billed separately against your AI credits.",
+      "url": "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga/",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "GitHub Desktop 4.0: Copilot splits your changes into focused commits, and each account gets its own commit identity",
+      "summary": "GitHub Desktop 4.0 adds Copilot-assisted commits: select the changes you want and Copilot plans, splits and creates focused commits, each with its own generated message. Each signed-in account can now have its own commit name and email, used automatically by the repositories assigned to it, so a work repository no longer commits with your personal email. You can pick an account when creating a repository and optionally share these identities with other Git apps.",
+      "url": "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Grok Build Desktop 3.34: a sidebar that syncs across computers, terminals that pick up where you left off, and reactions",
+      "summary": "Grok Build Desktop 3.34 syncs how your sidebar is grouped, ordered and folded across your computers, and terminal tabs show their earlier output above a fresh shell after you reopen the app. Starting an agent in a new worktree on your current branch brings your uncommitted changes, including new files. Agents and you can react to messages with emoji, you can reply to or draw on an image from the media viewer, and Auto-Publish is now on by default for new apps.",
+      "url": "https://grok.com/product/build/changelog",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Gemini Transcribe 1: up to 8 hours of audio with word timestamps, 37% cheaper than gemini-3.5-transcribe",
+      "summary": "Google released Gemini Transcribe 1 (gemini-transcribe-1) on the Interactions API and generateContent as a drop-in upgrade from gemini-3.5-transcribe. It handles up to 8 hours of audio with word-level timestamps, 8-speaker diarization (up to 15 minutes), a 1,000-term custom vocabulary and up to 93 languages. Paid-tier pricing is 37% lower: $1.25 per million audio input tokens and $7.50 per million text output tokens (about $0.0032 a minute). Gemini Transcribe Live 1 also launched on the Live API.",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog",
+      "verified": "2026-12-14"
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Proton launches Lumo Code, an open-source terminal coding agent, and an OpenAI-compatible Lumo API",
+      "summary": "Proton released Lumo Code, an open-source coding agent for macOS, Windows and Linux that reads code, edits files, runs commands and tests, and shows every change for review, with Plan mode, MCP servers, hooks, Skills and AGENTS.md support. It defaults to Lumo 2.0 Max but can use Anthropic, OpenAI or local models via Ollama or LM Studio, and needs an API key. The new Lumo API is OpenAI-compatible and runs on infrastructure in Switzerland and the EU; a new Lumo Ultra plan includes $50 of monthly API credits.",
+      "url": "https://proton.me/blog/lumo-code-api",
+      "verified": "2026-12-14"
+    },
     {
       "date": "2026-12-09",
       "name": "Claude Code 2.1.341: add short-lived gateway tokens to model requests, plus fixes for images, compaction and background sessions",
@@ -1524,168 +1664,7 @@
       "summary": "Lovable apps can now connect to Intercom to search and reply to support conversations, manage contacts and tickets, and search and publish help-centre articles. Add it from Connectors or ask Lovable in a project. Preview comments also got numbered threads and guest replies on shared links.",
       "url": "https://docs.lovable.dev/changelog",
       "verified": "2026-11-17"
-    },
-    {
-      "date": "2026-11-13",
-      "name": "Vercel Token Pass now $150 of tokens for $30/month",
-      "summary": "Token Pass (Early Access add-on for Pro teams) now includes $150 of monthly tokens, up from $80, for the same $30 per team per month. Covers featured open-weight models on AI Gateway such as Kimi K3, GLM 5.3 and DeepSeek V4.1 Flash; credit resets monthly with no rollover. Connect a coding agent with vercel token-pass.",
-      "url": "https://vercel.com/changelog/vercel-token-pass-now-includes-one-hundred-fifty-dollars-of-monthly-tokens",
-      "verified": "2026-11-17"
-    },
-    {
-      "date": "2026-11-13",
-      "name": "Google Antigravity Dynamic Workflows (/run-workflow)",
-      "summary": "Antigravity 2.32.0 adds Dynamic Workflows: type /run-workflow plus a task and the agent writes a short Python script that runs subagents in parallel or in sequence, shows it to you for approval, then runs it in the background and summarises the results. Scripts can be saved and reused. Available on Google AI Pro and Ultra in the Antigravity app and CLI.",
-      "url": "https://antigravity.google/docs/changelog/",
-      "verified": "2026-11-16"
-    },
-    {
-      "date": "2026-11-13",
-      "name": "GitHub Copilot to retire six models on 14 Dec",
-      "summary": "GitHub will deprecate Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3 across all Copilot experiences on 14 December 2026. Suggested swaps: Fable 5.2, Haiku 5.5, Gemini 4 Hydrogen, Gemini 4 Carbon and Grok 4.7. Haiku 4.5 stays for individual subscribers on annual plans.",
-      "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/",
-      "verified": "2026-11-15"
-    },
-    {
-      "date": "2026-11-13",
-      "name": "OpenAI Codex CLI 0.169: side-chat tabs",
-      "summary": "The opt-in terminal workspace now supports multiple side-chat tabs you can reopen after a restart, and you can search older tasks in the agent command center. Codex exec now keeps project config and MCP servers off in untrusted folders unless you pass --trust.",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0",
-      "verified": "2026-11-15"
-    },
-    {
-      "date": "2026-11-13",
-      "name": "Gemini 4 Hydrogen in GitHub Copilot (GA)",
-      "summary": "Google's Gemini 4 Hydrogen, its latest Flash model, is now generally available in GitHub Copilot for Pro, Pro+, Max, Business and Enterprise users, in VS Code, Visual Studio, Copilot CLI, the coding agent, github.com, JetBrains, Xcode and more. It is billed at provider list pricing under usage-based billing, and rollout is gradual.",
-      "url": "https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot/",
-      "verified": "2026-11-14"
-    },
-    {
-      "date": "2026-11-13",
-      "name": "Replit Performance Agent",
-      "summary": "Replit's Performance Agent looks for potential slowdowns in your code and logs. Open Monitoring and choose Run scan with Agent, then review and test the fixes before publishing. It needs a paid plan and edit access, and works before you publish. The same update lets admins share projects with individual Viewers.",
-      "url": "https://docs.replit.com/updates/2026/11/13/changelog",
-      "verified": "2026-11-14"
-    },
-    {
-      "date": "2026-11-13",
-      "name": "Claude Code 2.1.325: sandboxed Bash now asks permission by default",
-      "summary": "Claude Code 2.1.325 changes sandboxed Bash commands to follow the normal permission flow by default; set sandbox.autoAllowBashIfSandboxed: true to keep running them without prompts. It also fixes a security issue in decoding zstd-compressed responses, and adds prompt suggestions and a Console sign-in that creates no API key in VS Code.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325",
-      "verified": "2026-11-14"
-    },
-    {
-      "date": "2026-11-12",
-      "name": "Kiro Mobile for Android",
-      "summary": "Kiro Mobile is now on Google Play, so you can start, follow, steer and review Kiro cloud coding sessions from an Android phone without your laptop staying on. Edited files show as phone-sized diff cards with pull request status; you review and merge in your Git provider. Needs a Pro, Pro+, Pro Max or Power plan.",
-      "url": "https://kiro.dev/changelog/",
-      "verified": "2026-11-16"
-    },
-    {
-      "date": "2026-11-12",
-      "name": "Gemini 4 Hydrogen and Orchestrator in Google Antigravity",
-      "summary": "Google is rolling out Gemini 4 Hydrogen in Antigravity, plus Orchestrator, a model option where Gemini 4 Carbon or Argon plans and reviews while Hydrogen writes the edits and runs tests, handing back when it hits trouble. Google says Orchestrator got near-Carbon success on Terminal-Bench 4.1 using 24% less quota on average (self-reported). Orchestrator (Carbon) is for Google AI Ultra; Orchestrator (Argon) is for Ultra and paid Google AI Pro.",
-      "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
-      "verified": "2026-11-14"
-    },
-    {
-      "date": "2026-11-12",
-      "name": "Lovable connectors: Deel and Retool",
-      "summary": "Lovable added Deel and Retool as app and chat connectors. Deel lets apps read and update contracts, people, timesheets and time off; Retool lets apps manage your Retool organisation's members, groups and permissions and embed existing Retool apps. Add them from Connectors or ask Lovable in a project.",
-      "url": "https://docs.lovable.dev/changelog",
-      "verified": "2026-11-14"
-    },
-    {
-      "date": "2026-11-12",
-      "name": "Gemini 4 Hydrogen in Cursor",
-      "summary": "Google's Gemini 4 Hydrogen, the successor to Gemini 3.8 Flash, is now available in Cursor for everyday agentic coding. Cursor says that at its default effort it scores 54.3% on CursorBench, up from 39.6% for Gemini 3.8 Flash. It supports low, medium, high (default) and xhigh effort. It's a third-party model, so it isn't part of the usage included with Cursor plans.",
-      "url": "https://cursor.com/docs/models/gemini-4-hydrogen",
-      "verified": "2026-11-13"
-    },
-    {
-      "date": "2026-11-12",
-      "name": "Claude Code 2.1.323: Code Mode (experimental)",
-      "summary": "Claude Code 2.1.323 adds Code Mode, an experimental opt-in in which Claude writes JavaScript to call its tools rather than invoking them one at a time. Organisations can turn it off. The release also lets plugins declare a supported Claude Code version range, and adds a menu when a model needs usage credits that are off or used up.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
-      "verified": "2026-11-13"
-    },
-    {
-      "date": "2026-11-12",
-      "name": "Replit Agent can buy supplies and run Google Ads",
-      "summary": "Replit Agent can now buy supplies for your business and help you run Google Ads, without leaving Replit. Purchases use Link (by Stripe) and Visa: Agent prepares the checkout and waits for you to approve the total before anything is charged. Agentic Commerce is for Core and Pro users, starting in the US and limited to one-time purchases. For ads, Agent can draft copy, images and a budget across Google Search, YouTube, Display and Discover, and you approve before it launches.",
-      "url": "https://replit.com/blog/replit-agent-ads-commerce",
-      "verified": "2026-11-13"
-    },
-    {
-      "date": "2026-11-12",
-      "name": "Claude Meetings (beta)",
-      "summary": "Anthropic is rolling out Claude Meetings in beta on Team and Enterprise plans. You can add Claude to a Google Meet call as a visible participant that takes notes, answers questions, and builds docs, whiteboards and other artifacts during the call. Support for other video platforms is coming later. During the beta, notes and transcripts are free; artifacts Claude makes on the call are free through 10 February 2027.",
-      "url": "https://claude.com/resources/articles/claude-meetings",
-      "verified": "2026-11-13"
-    },
-    {
-      "date": "2026-11-12",
-      "name": "v0: Meta's Astryx design system",
-      "summary": "Meta's Astryx design system is now available in v0. You can select it for a project and v0 builds with Astryx's components, patterns and templates in context.",
-      "url": "https://v0.app/design-systems",
-      "verified": "2026-11-13"
-    },
-    {
-      "date": "2026-11-11",
-      "name": "Lovable Automations",
-      "summary": "Automations let Lovable take care of recurring work, such as a morning check of your published sites, a weekly summary of new signups, or a Friday list of the oldest items in your backlog. Ask for one in Chats and say how often, and Lovable posts what it finds there. Available on Free, Pro and Business plans, and each run is chat usage.",
-      "url": "https://docs.lovable.dev/changelog",
-      "verified": "2026-11-13"
-    },
-    {
-      "date": "2026-11-11",
-      "name": "Qwen Code 1.0 Preview",
-      "summary": "Alibaba's Qwen team released a v1.0.0-preview of Qwen Code that merges the agent capabilities of its Qoder coding tool and the open-source Qwen Code CLI into one agent for understanding, implementing, debugging and testing code. You can sign in with a Qwen or Qoder account, and it ships native installers for macOS, Linux and Windows that don't need a separate Node.js install. Marked as a preview, so interfaces and behaviour may change.",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v1.0.0-preview",
-      "verified": "2026-11-13"
-    },
-    {
-      "date": "2026-11-11",
-      "name": "Gemini 4 Hydrogen in Devin",
-      "summary": "Gemini 4 Hydrogen is now live in Devin Desktop and Devin CLI. On Cognition's FrontierCode 2.0 benchmark, it scores 38.2%, close to GPT-6.1 Sol's 39.0% and Gemini 4 Carbon's 40.0%, at $2.40 per task compared with Carbon's $4.04.",
-      "url": "https://devin.ai/blog/gemini-4-hydrogen",
-      "verified": "2026-11-13"
-    },
-    {
-      "date": "2026-11-10",
-      "name": "Cursor Projects goes multiplayer (beta)",
-      "summary": "Cursor Projects, where one coordinator directs a fleet of agents on large pieces of work, now lets you invite teammates into a Project to plan, build and ship together. A shared task board shows who's doing what, what each person's agents are working on and the PR behind each task. Rolling out in beta to all Cursor users.",
-      "url": "https://cursor.com/blog/projects-multiplayer",
-      "verified": "2026-11-11"
-    },
-    {
-      "date": "2026-11-10",
-      "name": "Gemini 4 Carbon in GitHub Copilot (GA)",
-      "summary": "Google's Gemini 4 Carbon, aimed at complex coding, agentic work and secure code generation, is generally available in GitHub Copilot for Pro+, Max, Business and Enterprise users, billed at provider list pricing. Pick it in VS Code, Visual Studio, Copilot CLI, the coding agent, JetBrains, Xcode and more; rollout is gradual.",
-      "url": "https://github.blog/changelog/2026-11-10-gemini-4-carbon-in-github-copilot/",
-      "verified": "2026-11-11"
-    },
-    {
-      "date": "2026-11-10",
-      "name": "v0 Security Review",
-      "summary": "Ask v0 to \"run a security review\" and it checks the code your chat changed (or your riskiest code) for missing auth checks, injection and SSRF, verifies each finding against the whole project, and reports a severity and suggested fix. It only changes code if you agree. Paid plans; uses v0 credits.",
-      "url": "https://v0.app/changelog",
-      "verified": "2026-11-11"
-    },
-    {
-      "date": "2026-11-10",
-      "name": "Copilot in Visual Studio gets a new engine",
-      "summary": "Visual Studio 2026 version 18.12 runs Copilot Chat on the Microsoft Copilot SDK, the same engine as Copilot CLI, the Copilot app and VS Code. You can steer it mid-task, see each step's results and per-request cost, watch subagents live and point it at folders outside your solution. On by default.",
-      "url": "https://devblogs.microsoft.com/visualstudio/copilot-in-visual-studio-just-got-a-major-upgrade/",
-      "verified": "2026-11-11"
-    },
-    {
-      "date": "2026-11-10",
-      "name": "Runpod for Agents",
-      "summary": "Runpod expanded its tools for letting coding agents handle GPU infrastructure: a hosted MCP server plus tested skills so Claude Code, Codex or Cursor can pick hardware, deploy Pods or Serverless endpoints, debug failures and shut things down. Destructive actions need your confirmation; native plugins for Claude Code, Codex and ChatGPT. Set up at agents.runpod.io.",
-      "url": "https://www.prnewswire.com/news-releases/runpod-for-agents-lets-developers-hand-infrastructure-work-to-their-coding-agents-302934084.html",
-      "verified": "2026-11-11"
     }
   ],
-  "lastVerified": "2026-12-10"
+  "lastVerified": "2026-12-14"
 }
