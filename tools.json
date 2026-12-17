@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "tools": [
     {
       "name": "Grok Build",
@@ -305,7 +305,7 @@
       "pricingUrl": "https://www.figma.com/pricing",
       "pricingNote": "Make is on Full seats; Dev, Collab and View seats can only try it in drafts. Starter can't use team libraries and must publish to the Figma Community to publish on the public web",
       "rankReason": "Native to where designs already live",
-      "lastChecked": "2026-11-26"
+      "lastChecked": "2026-12-17"
     },
     {
       "name": "Builder.io",
@@ -346,7 +346,7 @@
       "pricingUrl": "https://vercel.com/pricing",
       "pricingNote": "Usage-based extras",
       "rankReason": "Smoothest frontend/Next.js deploys with previews",
-      "lastChecked": "2026-11-25"
+      "lastChecked": "2026-12-17"
     },
     {
       "name": "Supabase",
@@ -510,6 +510,167 @@
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-16",
+      "name": "Replit acquires Cline, the open-source coding agent; Cline closes sign-ups and keeps its code open source",
+      "summary": "Replit has bought Cline, its fourth and largest acquisition, and the whole Cline team joins Replit. Replit says Cline has more than 15 million downloads and 100,000 daily active users, and will bring Cline's on-premises technology to Replit Cloud Agents for enterprises that want to choose where agents run and which models power them. Cline stays open source under Apache 2.0, and its latest release checks your hardware and sets up a local open model in one click with no account or API key.",
+      "url": "https://replit.com/news/replit-acquires-cline",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Replit Cloud Agents can now review GitHub pull requests, including ones written outside Replit",
+      "summary": "Replit Code Review checks every new or updated pull request in a read-only copy of the code with no network access, posts findings inline on GitHub and in Replit's Changes pane, and follows review instructions you set per workspace and repository. With PR Watch on, the Cloud Agent that opened a PR can fix flagged issues and push a new commit. Replit reports 94% precision and 65% recall of high-severity issues on its ReviewBench, averaging under two minutes per review. Available on Replit Enterprise through the Replit GitHub App.",
+      "url": "https://replit.com/blog/cloud-agents-code-review",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Grok Build cloud agents run on Windows (beta), plus HTTP secrets, environments as code, the Project API and custom roles",
+      "summary": "Grok Build (formerly Cursor) cloud agents can now run on their own Windows virtual machines in beta, so they can build and test .NET Framework services and Windows desktop apps and check the UI with computer use. Also new: environments declared in .cursor/environment.json, incremental environment builds (up to 7x faster internally), HTTP secrets that keep real credentials off the agent's machine, changing team settings by asking the agent (with admin approval), a Project API, and custom RBAC roles. Available on all paid plans; macOS VMs are coming.",
+      "url": "https://grok.com/news/grok-build-enterprise-updates",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Claude Code 2.1.349: up to 64 subagents at once, MCP server events (beta) and a built-in Claude API docs plugin",
+      "summary": "The default limit on subagents running at once in a session rises from 20 to 64 (32 on machines with 4 GB of memory or less; set CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS to change it). Subscribing to events from MCP servers is an opt-in beta on Pro, Max and Ultra, a built-in Claude Platform plugin searches the Claude API docs as you build, Claude Code asks you to sign in when an MCP server or claude.ai connector needs it mid-call, and the sandbox now fails a blocked network call at once and asks after the turn.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "GitHub Copilot is generally available in Xcode's built-in coding assistant",
+      "summary": "With Xcode 27.3 you can use GitHub Copilot directly in Xcode's built-in coding assistant, without a beta version of Xcode, to write code, explore your codebase and make changes across files. Set it up under Xcode > Settings > Intelligence; all Copilot plans are supported, and the separate GitHub Copilot for Xcode extension remains available.",
+      "url": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "MCP Apps in the GitHub Copilot app (public preview)",
+      "summary": "When a tool from a connected MCP server returns an MCP App, you can now use it inside the GitHub Copilot app: explore a chart, inspect a dashboard or fill out a form in the conversation, or open it in the session's side panel while you keep chatting. GitHub's examples are a Datadog latency chart and an Excalidraw architecture diagram. Tools without an interactive view work as before.",
+      "url": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "GitHub Copilot CLI 1.0.128: Agent Plugins 1.1, audio attachments with GPT-6.3 Astra, and automatic switching off retired models",
+      "summary": "Copilot CLI 1.0.128 adds Agent Plugins 1.1 support, including portable hooks and skills plus MCP profiles and extensions, and lets you attach WAV, MP3, M4A, WebM and Ogg recordings to prompts when using GPT-6.3 Astra. Sessions switch to an available model when yours is retired or disabled, organizations can let new sessions prefer a user's saved model, remote sessions follow the host's approval and plugin policies, and PowerShell commands start faster on Windows.",
+      "url": "https://github.com/github/copilot-cli/releases/tag/v1.0.128",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Claude API: official Rust SDK (public beta) and Sign in with Claude (beta); OpenTelemetry export is generally available",
+      "summary": "Anthropic launched a Rust SDK for the Claude API in public beta (cargo add anthropic), with typed requests and responses, streaming, structured outputs, retries and OpenTelemetry tracing; it also works with Amazon Bedrock, Google Cloud and Microsoft Foundry, and minor releases may break things until 1.0. Sign in with Claude is in beta, so your users can sign up or sign in to your app, connector or website with their Claude account, and you can create a sign-in app in the Claude Console without requesting access. OpenTelemetry export is out of beta.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Sakana Code: an open-source coding agent from Sakana AI, with the new Fugu Max v2 model",
+      "summary": "Sakana AI released Sakana Code, an open-source coding agent whose core engine and CLI are on GitHub under Apache 2.0, with a macOS desktop app and a CLI for macOS and Linux (Windows isn't supported yet). Its control loop, tools, middleware and interface can be swapped out as plugins, and the system prompt is editable. The default model is Fugu Max v2, a new orchestration model also available through Sakana's API at $1 input, $4.50 output and $0.10 cached input per million tokens.",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "OpenAI Codex CLI 0.178.0: GPT-6.3 Astra by default, Persistent mode in the terminal and spending warnings",
+      "summary": "New chats default to GPT-6.3 Astra for eligible accounts with no model configured. Run /goal on its own then send your task, toggle Persistent mode with /persistent and steer the current turn with Tab. /status shows monthly spending for supported providers and gateways and warns you at 70% and 85% of your limit, Windows users can open Cloud chats through the experimental /agents integration, and codex exec --json now reports tool calls, hook prompts and subagent activity.",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "GitHub Copilot can use a desktop and browser in cloud sessions to run, test and debug your app",
+      "summary": "With computer use, Copilot can interact with desktop applications and the preinstalled web browser in its cloud sandbox, so you can ask it to run, test and debug an app without setting it up on your own machine. It can share screenshots and videos of what it did so you can see how your changes look and behave. Available wherever Copilot cloud sessions are: the GitHub Copilot app, VS Code, github.com and GitHub Mobile.",
+      "url": "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Copilot cloud sandboxes get a file browser, terminal, port forwarding and Tailscale access (GA)",
+      "summary": "You can now browse, upload and download files in Copilot's cloud sandbox, open a terminal in the same environment Copilot is working in, and open a private URL to test a web app or API running in the sandbox from your own device (port forwarding is rolling out in phases through December to all Copilot plans). Add a COPILOT_TAILSCALE_AUTH_KEY Agents secret to connect cloud sessions to your Tailscale network for private registries and staging environments.",
+      "url": "https://github.blog/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Copilot code review: Adaptive and Max effort and Secret Protection AI Scan are generally available, with 30% off to 31 December",
+      "summary": "Adaptive effort, which picks Lite, Balanced or Max for each pull request based on its complexity and risk, and Max effort are now generally available, along with Secret Protection AI Scan, which flags exposed secrets on the lines a pull request adds. GitHub estimates an average review uses about $0.25 in AI credits on Lite, $1.50 on Balanced and $10 on Max. Automatic reviews at Adaptive effort dispatched from 15 to 31 December 2026 (Pacific time) cost 30% less.",
+      "url": "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Kimi K3.1 Pro is generally available in GitHub Copilot",
+      "summary": "Moonshot AI's open-weight model for multi-step coding tasks is rolling out on Copilot Pro, Pro+, Max, Business and Enterprise plans with usage-based billing, metered in GitHub AI Credits at Moonshot's per-token list rates; GitHub hosts it on Fireworks AI. Annual subscriptions that still use premium requests don't include it, and it is off by default for Business and Enterprise until an admin enables it. Available in VS Code, Visual Studio, Copilot CLI, the cloud agent, the Copilot app, github.com, GitHub Mobile, JetBrains IDEs, Xcode and Eclipse.",
+      "url": "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "GitHub Copilot retires five models: Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon and Grok 4.6",
+      "summary": "As of 14 December 2026 these models are deprecated across most Copilot experiences, including chat, inline edits, agent mode and code completions. GitHub's suggested replacements are Claude Fable 5.2, Claude Haiku 5.5, Gemini 4 Hydrogen, Gemini 4 Carbon and Grok 4.7. Claude Haiku 4.5 stays available to individual subscribers on annual plans, and Kimi K3 follows on 18 December 2026. Update any workflows or integrations that name these models.",
+      "url": "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Copilot Agent Merge in the cloud now fixes review comments and code scanning alerts",
+      "summary": "Agent Merge watches your pull request and fixes what blocks it from merging. In the cloud it can now also address reviews from Copilot code review and from human reviewers, plus code scanning alerts, on top of failed Actions workflows and merge conflicts. Organizations can turn it on automatically across repositories so developers don't have to enable it on each pull request. It is also available locally in the GitHub Copilot app and VS Code.",
+      "url": "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Next.js security release: eight vulnerabilities patched in 16.5.2 and 15.5.31",
+      "summary": "The Next.js team disclosed eight security vulnerabilities, including a way to skip Next.js Middleware, request headers being passed on to other sites, and build files becoming public in an unusual setup. They are patched in Next.js 16.5.2 and 15.5.31; there are no patched 13.x or 14.x versions, so upgrade to 15 or 16 and redeploy. Netlify says one issue also needs an updated Netlify Next.js adapter. If an AI tool built your site, ask it whether the project uses Next.js and which version.",
+      "url": "https://www.netlify.com/changelog/2026-12-15-nextjs-security-vulnerabilities/",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "Lovable: App levels for Enterprise apps, and cost approval before creating images, video or audio",
+      "summary": "On Enterprise plans, App levels (beta) sort every app into a level such as Self-service, Admin supported or Governed based on who can open it and whether it holds sensitive data, and publishing policies can apply to chosen levels, for example requiring approval only for Governed apps. On all plans, Lovable now asks before creating media when a request would use 5 build credits or more or its cost is hard to estimate, shows the estimated credits, and suggests a smaller version if it would exceed your balance.",
+      "url": "https://docs.lovable.dev/changelog",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "Claude Code 2.1.347: /eval-builder for code review, one-key approvals when auto mode blocks something, and an rm guard",
+      "summary": "New /eval-builder (beta on paid Claude plans) tests /code-review on your past pull requests so you can see whether a REVIEW.md change helps. When auto mode blocks an action, Claude Code now offers a prompt to allow it (Ctrl+X Y always, Ctrl+X O once), and on macOS, Linux and WSL it refuses to rm your home folder, the whole disk or a top-level system folder, even in a script. API-key and Console users get /desktop, and there are five breaking changes, including CLAUDE_CONFIG_DIR no longer loading ~/.claude instructions.",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "ChatGPT merges Chat and Work into one conversation; ChatGPT and Codex now share one usage allowance",
+      "summary": "You can now ask a question, create a file and take action on the web in the same ChatGPT conversation, starting on Instant and letting ChatGPT switch to higher reasoning for complex tasks. It is rolling out on web, desktop and mobile for Plus, Pro and Business users, and on those plans ChatGPT and Codex now share a usage allowance; text replies on Instant don't count toward it. OpenAI also added Skydive to the ChatGPT desktop app for Mac to control your Mac by voice or text.",
+      "url": "https://developers.openai.com/codex/changelog",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "DeepSeek-V4.1-Flash-1214: faster agent work and better computer use, same API name and price",
+      "summary": "DeepSeek updated its Flash model to DeepSeek-V4.1-Flash-1214 on web, app and API; you still call it as deepseek-flash and pricing is unchanged. DeepSeek reports Terminal Bench 4.1 at 61.1 (run in the Claude Code harness) and OSWorld V2.1 at 83.3, and says parallel tool calls cut end-to-end task time at a similar output length. Computer use works in DeepSeek Harness, Codex, Claude Code and OpenCode.",
+      "url": "https://api-docs.deepseek.com/updates",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "Devin Desktop (Windsurf) 3.17.19: Devin Outcomes with dollar budgets",
+      "summary": "Devin Desktop now supports Devin Outcomes, with an Outcomes tab on the Bots page, one-step creation, dollar budgets and approving an Outcome's budget from its chat card. Archived Bots open a read-only view of their conversation, and creating your first Bot now opens its chat. Version 3.17.21 on 15 December fixed switching organization from the Home composer.",
+      "url": "https://docs.devin.ai/desktop/changelog",
+      "verified": "2026-12-17"
+    },
+    {
+      "date": "2026-12-14",
+      "name": "Lovable apps get Gemini Omni 1.2 Flash for video, connector suggestions in project chat, and a Lock Screen shortcut on iPhone",
+      "summary": "Your app's video features can now use Google's Gemini Omni 1.2 Flash, the new default video model, for clips up to 15 seconds guided by reference videos; apps on Omni 1.1 Flash keep it until you ask to switch. Project chat now suggests up to 3 connectors with a reason and a Connect button, the iPhone app can start a new chat from the Lock Screen, Control Center, Action button or Shortcuts, and the iOS app has a faster, redesigned dashboard.",
+      "url": "https://docs.lovable.dev/changelog",
+      "verified": "2026-12-17"
+    },
     {
       "date": "2026-12-13",
       "name": "Qwen Code 0.30.0: sub-sessions in their own Git worktree, and qwen serve spreads sessions across processes",
@@ -1629,42 +1790,7 @@
       "summary": "claude mcp add-json <name> - reads the server's JSON from stdin so API tokens stay off the command line, /status now lists broken agent, skill and command files, and /export asks before overwriting a file. Also fixes project-scope mcp add/remove wiping other keys in .mcp.json.",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.327",
       "verified": "2026-11-18"
-    },
-    {
-      "date": "2026-11-16",
-      "name": "ngrok MCP server (all plans, including free)",
-      "summary": "ngrok's MCP server is live at mcp.ngrok.com/mcp. Your coding agent can list and explain endpoints, query traffic from Traffic Inspector, write and validate Traffic Policy rules, report usage and search the current ngrok docs. Works on every ngrok plan, including free.",
-      "url": "https://ngrok.com/blog/mcp",
-      "verified": "2026-11-17"
-    },
-    {
-      "date": "2026-11-16",
-      "name": "Vercel Spend Management: project and product budgets",
-      "summary": "Set a budget for a single project (optionally pausing just its production deployments when it's reached) or for one product such as Fast Data Transfer, alongside team budgets. Alerts at 50%, 75% and 100%; also manageable with vercel billing budgets in the CLI. No extra cost for Pro teams.",
-      "url": "https://vercel.com/changelog/set-budgets-for-projects-and-products-in-spend-management",
-      "verified": "2026-11-17"
-    },
-    {
-      "date": "2026-11-16",
-      "name": "Lovable: test database changes in a draft",
-      "summary": "On projects using Lovable's built-in backend, a draft now gets its own backend filled with example data, so you can test a change that stores new information without touching your live app. Accepting the draft applies the change to the live database and leaves the test data behind. Chats can also now be archived.",
-      "url": "https://docs.lovable.dev/changelog",
-      "verified": "2026-11-17"
-    },
-    {
-      "date": "2026-11-16",
-      "name": "TeamCity AI Agents plugin: Codex and Claude Code in CI (experimental)",
-      "summary": "JetBrains' experimental plugin installs Codex or Claude Code on a TeamCity build agent, hands over provider credentials only for the build, and records token counts and the agent's full trajectory as HTML/JSON. Connects to OpenAI, Anthropic, OpenRouter, LiteLLM or JetBrains Air.",
-      "url": "https://blog.jetbrains.com/teamcity/2026/11/run-ai-agents-in-teamcity/",
-      "verified": "2026-11-17"
-    },
-    {
-      "date": "2026-11-15",
-      "name": "Lovable connector: Intercom",
-      "summary": "Lovable apps can now connect to Intercom to search and reply to support conversations, manage contacts and tickets, and search and publish help-centre articles. Add it from Connectors or ask Lovable in a project. Preview comments also got numbered threads and guest replies on shared links.",
-      "url": "https://docs.lovable.dev/changelog",
-      "verified": "2026-11-17"
     }
   ],
-  "lastVerified": "2026-12-14"
+  "lastVerified": "2026-12-17"
 }
