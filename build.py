@@ -12,8 +12,8 @@ BASE = "https://shiprank.co.uk/"  # hosting address only; never shown as text
 d = json.load(open("tools.json"))
 slug = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 e = html.escape
-YEAR = d["lastVerified"][:4]
-LV = d["lastVerified"]
+LV = max(d.get("updated", ""), d.get("lastVerified", ""))
+YEAR = LV[:4]
 def nice(ds):
     try: return datetime.date.fromisoformat(ds).strftime("%-d %b %Y")
     except Exception: return ds
