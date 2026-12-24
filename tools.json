@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "tools": [
     {
       "name": "Grok Build",
@@ -212,7 +212,7 @@
       "rank": 1,
       "url": "https://platform.openai.com",
       "bestFor": "General-purpose models for your app",
-      "pricing": "Free tier: Unknown · Entry: From $0.05 per 1M input tokens (gpt-5-nano); gpt-6.1-sol $2/$10 per 1M in/out",
+      "pricing": "Free tier: Unknown · Entry: From $0.10/$0.50 per 1M in/out (gpt-6-luna); gpt-6.2-sol $2/$10; gpt-6.3-astra $8/$40",
       "pros": [
         "Broad model range"
       ],
@@ -220,11 +220,11 @@
         "Costs at scale"
       ],
       "freeTier": "Unknown",
-      "entryPrice": "From $0.05 per 1M input tokens (gpt-5-nano); gpt-6.1-sol $2/$10 per 1M in/out",
+      "entryPrice": "From $0.10/$0.50 per 1M in/out (gpt-6-luna); gpt-6.2-sol $2/$10; gpt-6.3-astra $8/$40",
       "pricingUrl": "https://platform.openai.com/docs/pricing",
       "pricingNote": "USD, pay-as-you-go",
       "rankReason": "Widest model range and tooling",
-      "lastChecked": "2026-11-28"
+      "lastChecked": "2026-12-24"
     },
     {
       "name": "Anthropic API",
@@ -386,7 +386,7 @@
       "pricingUrl": "https://www.netlify.com/pricing",
       "pricingNote": "Credit-based",
       "rankReason": "Simple, cheap static hosting",
-      "lastChecked": "2026-11-28"
+      "lastChecked": "2026-12-24"
     },
     {
       "name": "ElevenLabs",
@@ -506,10 +506,80 @@
       "pricingUrl": "https://platform.openai.com/docs/pricing",
       "pricingNote": "No separate SDK pricing page",
       "rankReason": "Minimal and simple, but less flexible than LangGraph",
-      "lastChecked": "2026-11-28"
+      "lastChecked": "2026-12-24"
     }
   ],
   "releases": [
+    {
+      "date": "2026-12-23",
+      "name": "Lovable adds cross-project workspace memory and five new app + chat connectors",
+      "summary": "Lovable can now read project memory from other editable projects in the same workspace (read-only, respecting cross-project sharing settings) so it reuses prior decisions without asking again. Five new app + chat connectors also launched: GetResponse, Bitly, PagerDuty, Clerk, and Brandfetch.",
+      "url": "https://docs.lovable.dev/changelog",
+      "verified": "2026-12-24"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "OpenAI Codex CLI v0.180.0 adds --effort flag, automatic approval review, and long-running MCP task progress",
+      "summary": "Codex CLI rust-v0.180.0 adds --effort to codex exec and codex review (plus --verbosity and --reasoning-summary locally), defaults eligible workspace-write sessions to automatic approval review, tracks long-running MCP tasks with live progress, and lets you start or resume sessions while a turn is running.",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "verified": "2026-12-24"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Vercel Drives are now accessible without a Sandbox, and Vercel Daemons run in custom environments",
+      "summary": "You can now upload files to a Vercel Drive before an agent runs and download results after its sandbox stops without needing a live Sandbox. Vercel Daemons also gained custom environment support for testing in staging or QA before production.",
+      "url": "https://vercel.com/changelog",
+      "verified": "2026-12-24"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Supabase ships Supabase.AspNetCore.Authentication for ASP.NET Core APIs",
+      "summary": "The new NuGet package validates Supabase Auth access tokens in .NET 8+ ASP.NET Core APIs with a single registration call and can optionally make downstream Supabase calls as the signed-in user so Postgres Row Level Security (RLS) applies automatically.",
+      "url": "https://supabase.com/changelog",
+      "verified": "2026-12-24"
+    },
+    {
+      "date": "2026-12-22",
+      "name": "Vercel AI Gateway launches batch processing (beta) and adds ByteDance Seedance 2.6 Flash",
+      "summary": "Vercel AI Gateway batch processing is now in beta with zero payload storage and drop-in support for AI SDK, Anthropic Messages, and OpenAI Batch APIs. ByteDance's Seedance 2.6 Flash video generation model is also available through AI Gateway with a single API key.",
+      "url": "https://vercel.com/changelog",
+      "verified": "2026-12-24"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 at the same prices, with 2x holiday limits",
+      "summary": "Opus 5.6 ($4/$20 per 1M tokens) and Sonnet 5.6 ($2/$10) bring stronger coding, vision, and spatial skills with a 1M context window. Sonnet 5.6 becomes the new default on the claude.ai Free plan, both power Claude 3D Builds artifacts, and eligible paid plans get up to 2x usage limits from 21 Dec to 3 Jan.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "verified": "2026-12-24"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "Claude Code v2.1.354–2.1.358: Opus 5.6 and Sonnet 5.6 defaults, connector file transfers, and Windows auto mode",
+      "summary": "Claude Code 2.1.354 makes Opus 5.6 and Sonnet 5.6 the default models on most plans, adds fast mode for Opus 5.6 on Google Cloud/Vertex, and lets you send local files to connectors and save files they offer. Subsequent updates through v2.1.358 (24 Dec) add reliability fixes and improved Windows auto mode rm checks in Git Bash.",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "verified": "2026-12-24"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "Claude Opus 5.6 and Claude Sonnet 5.6 are generally available in GitHub Copilot",
+      "summary": "Anthropic's Claude Opus 5.6 and Sonnet 5.6 are now GA in GitHub Copilot. In early testing, Opus 5.6 solved more multistep terminal coding tasks in fewer steps than Opus 5.5 and used significantly fewer tokens in VS Code.",
+      "url": "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "verified": "2026-12-24"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "OpenAI GPT-Ada enters private preview in GitHub Copilot",
+      "summary": "OpenAI's GPT-Ada is in private preview for a limited group of GitHub Copilot customers across VS Code, Visual Studio, Copilot CLI, cloud agent, JetBrains, Xcode, and more. It targets complex, long-running coding tasks and can coordinate multiple agents across large codebases.",
+      "url": "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "verified": "2026-12-24"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "Windsurf (Devin Desktop) v3.18.2 adds desktop computer use for Devin Local and Windows Remote SSH",
+      "summary": "Devin Local sessions in Devin Desktop (Windsurf) v3.18.2 can now use computer use to control applications on macOS, Windows, and Linux desktops. The release also adds Remote SSH support for Windows hosts running OpenSSH server in Editor mode and a Start Devin at login setting on macOS and Linux.",
+      "url": "https://windsurf.com/changelog",
+      "verified": "2026-12-24"
+    },
     {
       "date": "2026-12-21",
       "name": "Supabase .NET SDK reaches 100% feature parity with the SDK capability matrix",
@@ -1657,62 +1727,6 @@
       "summary": "Follow thread links from search results and transcripts to reopen saved conversations and nested agents, press Tab to complete slash-command arguments, and jump between task groups in the agent command center. App-server clients can pick Amazon Bedrock Runtime at setup, and codex exec resume now restores saved sandbox permissions and workspace roots.",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
       "verified": "2026-11-24"
-    },
-    {
-      "date": "2026-11-23",
-      "name": "Lovable: publish to Databricks, auto test users and redesigned security checks",
-      "summary": "Projects linked to Databricks can now publish as a Databricks App from the publish dialog. When testing pages that need a signed-in user, Lovable can create (and later remove) a test user with your approval. The Security view now shows checks first, and running checks doesn't use credits. Also new: Asaas payments for Brazil and a Paper design connector.",
-      "url": "https://docs.lovable.dev/changelog",
-      "verified": "2026-11-25"
-    },
-    {
-      "date": "2026-11-23",
-      "name": "Gemini API file slicing controls",
-      "summary": "Pass PDFs, Office and OpenDocument files, audio and video to the Gemini API and ask for only the pages, sheet and cell ranges, or time segments you need; you're billed tokens only for the parts Gemini inspects. Works across all Gemini 4 models in Google AI Studio and the Gemini platform.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
-      "verified": "2026-11-25"
-    },
-    {
-      "date": "2026-11-23",
-      "name": "Supabase Knowledge Base (supabase.com/kb)",
-      "summary": "A new open-source home for migration guides (from Firebase, Auth0, Neon, Heroku, Vercel Postgres and more), hundreds of troubleshooting articles, FAQs, tutorials and community guides. Every page has a Markdown version that coding agents can request, and it's wired into Supabase's llms.txt.",
-      "url": "https://supabase.com/blog/introducing-supabase-knowledge-base",
-      "verified": "2026-11-25"
-    },
-    {
-      "date": "2026-11-23",
-      "name": "Claude Ship (beta): Claude reviews, fixes and approves pull requests",
-      "summary": "Anthropic's new PR workflow pairs Code Review (GA) with two beta agents: PR Steward keeps a pull request green by fixing failing CI, merge conflicts and review feedback, and Claude Approvals approves routine changes under a policy file in the repo. Developers can run the new /ship command in Claude Code. Available on Claude Team and Enterprise for GitHub repos, billed on tokens.",
-      "url": "https://claude.com/resources/articles/introducing-claude-ship",
-      "verified": "2026-11-24"
-    },
-    {
-      "date": "2026-11-23",
-      "name": "Claude Code 2.1.331: Code Mode on Bedrock and Foundry, API check in claude doctor",
-      "summary": "Code Mode now works in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS. claude doctor gains an API connectivity section, plugins can list optional dependencies, and fixes cover MCP tool calls that hung for up to 30 minutes and /compact losing part of its summary.",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-      "verified": "2026-11-24"
-    },
-    {
-      "date": "2026-11-23",
-      "name": "GLM-5.4: Z.ai's coding model built on a Loop Transformer",
-      "summary": "Z.ai's new flagship loops 28 layers of its 750B GLM-5 base twice for deeper reasoning, adds vision, and targets \"Generalized Coding\" such as games, 3D and CAD work. Available now in the GLM Coding Plan, ZCode and Z.ai Chat; API access is listed as coming soon and open weights are promised after safety hardening.",
-      "url": "https://z.ai/blog/glm-5.4",
-      "verified": "2026-11-24"
-    },
-    {
-      "date": "2026-11-23",
-      "name": "Vercel Drives get CLI commands and standalone SDKs",
-      "summary": "Create, list, fork and delete Vercel Drives with new vercel drives CLI commands, the @vercel/drives TypeScript SDK, the vercel-drives Python SDK or a /v1/drives REST API, without needing Sandbox APIs. Drives still mount into Vercel Sandboxes and are available on Hobby, Pro and Enterprise.",
-      "url": "https://vercel.com/changelog/vercel-drives-adds-cli-commands-and-standalone-sdks",
-      "verified": "2026-11-24"
-    },
-    {
-      "date": "2026-11-21",
-      "name": "Cline 4.1.27: LM Studio API keys and full-length file reads",
-      "summary": "Adds an API key field for LM Studio servers that require authentication and read-only badges on MCP tools. read_files results are no longer cut to 8k characters (up to 2,000 lines or about 48k characters), and with no saved model the Cline provider now starts on the first free model.",
-      "url": "https://github.com/cline/cline/releases/tag/v4.1.27",
-      "verified": "2026-11-23"
     }
   ],
   "lastVerified": "2026-12-17"
